@@ -102,9 +102,6 @@ log-level: warning  # 日志等级（可选：debug, info, warning, error）
 #  - strict, 默认，由 mihomo 判断是否开启
 #  - off, 不匹配进程，推荐在路由器上使用此模式
 find-process-mode: 'off'
-# 全局 TLS 指纹，优先低于 proxy 内的 client-fingerprint
-# 可选： "chrome","firefox","safari","ios","random","none" options.
-global-client-fingerprint: chrome
 keep-alive-idle: 600  # Keep-Alive 空闲超时时间，单位为秒
 keep-alive-interval: 30  # Keep-Alive 的发送间隔，单位为秒
 
