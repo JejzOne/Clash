@@ -17,6 +17,10 @@ proxies:
     persistent-keepalive: 25
     mtu: 1420
     udp: true
+    dns:
+      - 119.29.29.29
+      - 223.5.5.5
+    remote-dns-resolve: true
 ```
 然后改RULE-SET,Lan,DIRECT
 ```yaml
