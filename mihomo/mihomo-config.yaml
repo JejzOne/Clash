@@ -191,14 +191,14 @@ dns:
   direct-nameserver: # 专用于direct出口域名解析的 DNS 服务器，非必要配置项，如果不填则遵循nameserver-policy、nameserver和fallback的配置
     - https://dns.pub/dns-query
     - https://dns.alidns.com/dns-query
-  namesercer-policy:    # 为规则集中部分网站或规则指定解析dns服务器
+  nameserver-policy:    # 为规则集中部分网站或规则指定解析dns服务器
    '+.baidu.com': '114.114.114.114' #指定百度DNS服务器
    "rule-set:ChinaMedia,Jejz_Cn,ChinaNoMedia,ChinaIPs": #指定这些规则集DNS服务器
       - https://dns.pub/dns-query
       - https://dns.alidns.com/dns-query
    "rule-set:Proxy": #指定这些规则集DNS服务器
-      - tls://1.1.1.1#🚀 全局设置
-      - tls://8.8.4.4#🚀 全局设置
+      - tls://1.1.1.1
+      - tls://8.8.4.4
   nameserver: #默认的域名解析服务器，如不配置 fallback/proxy-server-nameserver , 则所有域名都由 nameserver 解析
     - 223.5.5.5
     - 119.29.29.29
