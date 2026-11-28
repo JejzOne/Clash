@@ -51,16 +51,8 @@ proxy-providers:
       udp: true
 
 ##############################################
-
-# 用于下载订阅时指定UA
-global-ua: clash.meta
-
 # 全局配置
-port: 7890 # HTTP(S) 代理端口
-socks-port: 7891 # SOCKS5 代理端口
-redir-port: 7892 # redirect 透明代理端口，仅能代理 TCP 流量，仅适用于 Linux 以及 macOS 使用
-tproxy-port: 1536 # tproxy 透明代理端口，可以代理 TCP 以及 UDP 流量，仅限 linux 适用 (Android 设备属于 Linux 设备）
-mixed-port: 7893 # HTTP(S) 和 SOCKS 代理混合端口
+mixed-port: 7890 # HTTP(S) 和 SOCKS 代理混合端口
 ipv6: true # 开启 IPv6 总开关，关闭阻断所有 IPv6 链接和屏蔽 DNS 请求 AAAA 记录
 allow-lan: true # 允许局域网连接
 bind-address: "*"  # 绑定的 IP 地址， "*" 表示绑定所有 IP都能代理
@@ -85,6 +77,8 @@ geox-url:
   geosite: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat"
   mmdb: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/country-lite.mmdb"
   asn: "https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/GeoLite2-ASN.mmdb"
+global-ua: clash.meta # 全局UA，默认为clash.meta
+etag-support: true # 资源下载的 ETag 支持，使重复资源不会重复下载
 
 # 控制面板
 external-controller: 0.0.0.0:9090
@@ -95,7 +89,7 @@ external-ui-name: zashboard
 external-ui-url: "https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip"
 # 下载面板地址可更换：https://github.com/MetaCubeX/metacubexd/archive/refs/heads/gh-pages.zip
 
-
+# 运行设置
 mode: rule # 运行模式：rule 规则匹配；global 全局代理(需要在GLOBAL策略组选择代理/策略)；direct 全局直连
 log-level: warning  # 日志等级（可选：debug, info, warning, error）
 # 匹配进程 always/strict/off
@@ -115,7 +109,7 @@ profile:
 sniffer:
   enable: true
   force-dns-mapping: true # 对 redir-host 类型识别的流量进行强制嗅探
-  parse-pure-ip: true # 对所有未获取到域名的流量进行强制嗅探
+  parse-pure-ip: false # 对所有未获取到域名的流量进行强制嗅探
   override-destination: true # 是否使用嗅探结果作为实际访问,默认为 true
   sniff:
     HTTP:
@@ -140,6 +134,14 @@ sniffer:
     # 向日葵服务
     - "*.oray.com"
     - "*.sunlogin.net"
+
+# NTP 时间同步
+ntp:
+  enable: true
+  write-to-system: false
+  server: ntp.aliyun.com
+  port: 123
+  interval: 30
 
 # 代理模式
 tun:
