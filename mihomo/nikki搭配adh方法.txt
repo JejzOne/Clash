@@ -1,3 +1,4 @@
+# 方法①
 1.openwrt - 网络 - DHCP/DNS - 转发写入 127.0.0.1#1053
 
 2.AdGuardHome.yaml文件放openwrt的etc目录【账号/密码:admin/admin】，然后 AdGuard Home - 5335 重定向 - 无
@@ -5,3 +6,12 @@
 3.nikki - 配置文件(上传配置文件) - 插件配置【选择配置文件(mihomo-adh-config.yaml) / 仅核心(打钩)】
 
 4.更新核心方法 - update_nikki.sh放openwrt的root目录 - ssh命令输入【sh update_nikki.sh】
+
+##################
+
+# 方法②
+1.AdGuardHome.yaml文件放openwrt的etc目录【账号/密码:admin/admin】，然后 AdGuard Home - 5335 重定向 - 重定向53到AdGuardHome
+
+2.AdGuardHome管理页面 - DNS - 上游 DNS 服务器 - 服务器地址写入 127.0.0.1:1053
+
+3.nikki - 配置文件(上传配置文件) - 插件配置【选择配置文件(mihomo-config.yaml) / 仅核心(打钩)】
