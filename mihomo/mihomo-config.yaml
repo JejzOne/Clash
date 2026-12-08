@@ -110,7 +110,7 @@ profile:
 sniffer:
   enable: true
   force-dns-mapping: true # 对 redir-host 类型识别的流量进行强制嗅探
-  parse-pure-ip: false # 对所有未获取到域名的流量进行强制嗅探
+  parse-pure-ip: true # 对所有未获取到域名的流量进行强制嗅探
   override-destination: true # 是否使用嗅探结果作为实际访问,默认为 true
   sniff:
     HTTP:
@@ -154,7 +154,7 @@ tun:
     - "tcp://any:53"
   auto-route: true # 自动设置全局路由,可以自动将全局流量路由进入 tun 网卡
   auto-redirect: true # 自动配置 iptables 以重定向 TCP 连接。仅支持 Linux。带有 auto-redirect 的 auto-route 现在可以在路由器上按预期工作，无需干预。
-  loopback-address: # 自签SideStore/StosVPN效果
+  loopback-address: # 回环功能，类似LocalDevVPN功能
     - 10.7.0.1
     - 10.7.1.1
   auto-detect-interface: true # 自动选择流量出口接口,多出口网卡同时连接的设备建议手动指定出口网卡
@@ -186,25 +186,26 @@ dns:
     - "+.ntp.ntsc.ac.cn"
     - "+.cn.ntp.org.cn"
   default-nameserver: #默认 DNS, 用于解析 DNS 服务器 的域名，必须为 IP, 可为加密 DNS
-    - https://223.5.5.5/dns-query
-    - https://223.6.6.6/dns-query
+    - https://223.5.5.5/dns-query#DIRECT
+    - https://223.6.6.6/dns-query#DIRECT
   proxy-server-nameserver: # 专用于节点域名解析的 DNS 服务器，非必要配置项，如果不填则遵循nameserver-policy、nameserver和fallback的配置
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query#DIRECT
+    - https://dns.alidns.com/dns-query#DIRECT
   direct-nameserver: # 专用于direct出口域名解析的 DNS 服务器，非必要配置项，如果不填则遵循nameserver-policy、nameserver和fallback的配置
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
-  nameserver-policy:    # 为规则集中部分网站或规则指定解析dns服务器
-   '+.baidu.com': '114.114.114.114' #指定百度DNS服务器
+    - https://doh.pub/dns-query#DIRECT
+    - https://dns.alidns.com/dns-query#DIRECT
+  direct-nameserver-follow-policy: true # 是否遵循nameserver-policy，默认为不遵守，仅当direct-nameserver不为空时生效
+  nameserver-policy: # 为规则集中部分网站或规则指定解析dns服务器
+   '+.baidu.com': '114.114.114.114#DIRECT' #指定百度DNS服务器
    "rule-set:ChinaMedia,Jejz_Cn,ChinaNoMedia,ChinaIPs": #指定这些规则集DNS服务器
-      - https://doh.pub/dns-query
-      - https://dns.alidns.com/dns-query
+      - https://doh.pub/dns-query#DIRECT
+      - https://dns.alidns.com/dns-query#DIRECT
    "rule-set:Proxy,Jejz_Un,Telegram,YouTube,Netflix,OpenAI,Twitter": #指定这些规则集DNS服务器
       - https://dns.google/dns-query#🚀 全局设置
       - https://dns.cloudflare.com/dns-query#🚀 全局设置
   nameserver: #默认的域名解析服务器，如不配置 fallback/proxy-server-nameserver , 则所有域名都由 nameserver 解析
-    - https://doh.pub/dns-query
-    - https://dns.alidns.com/dns-query
+    - https://doh.pub/dns-query#DIRECT
+    - https://dns.alidns.com/dns-query#DIRECT
 
 # 策略组
 proxy-groups:
