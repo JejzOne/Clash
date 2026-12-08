@@ -200,7 +200,7 @@ dns:
    "rule-set:ChinaMedia,Jejz_Cn,ChinaNoMedia,ChinaIPs": #指定这些规则集DNS服务器
       - https://doh.pub/dns-query#DIRECT
       - https://dns.alidns.com/dns-query#DIRECT
-   "rule-set:Proxy,Jejz_Un,Telegram,YouTube,Netflix,OpenAI,Twitter": #指定这些规则集DNS服务器
+   "rule-set:Proxy,Jejz_Un,Telegram,YouTube,Netflix,OpenAI,Twitter,GlobalMedia": #指定这些规则集DNS服务器
       - https://dns.google/dns-query#🚀 全局设置
       - https://dns.cloudflare.com/dns-query#🚀 全局设置
   nameserver: #默认的域名解析服务器，如不配置 fallback/proxy-server-nameserver , 则所有域名都由 nameserver 解析
