@@ -1,10 +1,10 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-18 19:08:33
+# UPDATED: 2026-12-17 05:23:49
 # BEHAVIOR: classical
-# IP-CIDR: 11955
-# IP-CIDR6: 4082
+# IP-CIDR: 11940
+# IP-CIDR6: 4080
 # IP-ASN: 5076
 
 payload:
@@ -279,7 +279,6 @@ payload:
 - 'IP-CIDR,101.37.0.0/16,no-resolve'
 - 'IP-CIDR,101.38.0.0/15,no-resolve'
 - 'IP-CIDR,101.39.0.0/16,no-resolve'
-- 'IP-CIDR,101.39.224.0/20,no-resolve'
 - 'IP-CIDR,101.4.0.0/14,no-resolve'
 - 'IP-CIDR,101.40.0.0/14,no-resolve'
 - 'IP-CIDR,101.40.0.0/16,no-resolve'
@@ -356,7 +355,6 @@ payload:
 - 'IP-CIDR,101.96.8.0/22,no-resolve'
 - 'IP-CIDR,101.99.96.0/19,no-resolve'
 - 'IP-CIDR,102.141.200.0/24,no-resolve'
-- 'IP-CIDR,102.220.89.0/24,no-resolve'
 - 'IP-CIDR,102.220.90.0/24,no-resolve'
 - 'IP-CIDR,102.38.229.0/24,no-resolve'
 - 'IP-CIDR,103.1.168.0/22,no-resolve'
@@ -3688,7 +3686,6 @@ payload:
 - 'IP-CIDR,110.42.0.0/15,no-resolve'
 - 'IP-CIDR,110.42.0.0/20,no-resolve'
 - 'IP-CIDR,110.42.128.0/17,no-resolve'
-- 'IP-CIDR,110.42.16.0/24,no-resolve'
 - 'IP-CIDR,110.42.18.0/23,no-resolve'
 - 'IP-CIDR,110.42.20.0/22,no-resolve'
 - 'IP-CIDR,110.42.24.0/21,no-resolve'
@@ -3998,18 +3995,9 @@ payload:
 - 'IP-CIDR,112.64.0.0/14,no-resolve'
 - 'IP-CIDR,112.73.0.0/16,no-resolve'
 - 'IP-CIDR,112.73.0.0/19,no-resolve'
-- 'IP-CIDR,112.73.104.0/24,no-resolve'
-- 'IP-CIDR,112.73.106.0/23,no-resolve'
-- 'IP-CIDR,112.73.108.0/22,no-resolve'
-- 'IP-CIDR,112.73.112.0/23,no-resolve'
-- 'IP-CIDR,112.73.115.0/24,no-resolve'
-- 'IP-CIDR,112.73.116.0/24,no-resolve'
-- 'IP-CIDR,112.73.118.0/23,no-resolve'
 - 'IP-CIDR,112.73.118.0/24,no-resolve'
-- 'IP-CIDR,112.73.120.0/21,no-resolve'
 - 'IP-CIDR,112.73.128.0/17,no-resolve'
 - 'IP-CIDR,112.73.64.0/18,no-resolve'
-- 'IP-CIDR,112.73.96.0/21,no-resolve'
 - 'IP-CIDR,112.74.0.0/15,no-resolve'
 - 'IP-CIDR,112.74.0.0/16,no-resolve'
 - 'IP-CIDR,112.8.0.0/13,no-resolve'
@@ -5674,7 +5662,6 @@ payload:
 - 'IP-CIDR,123.49.192.0/22,no-resolve'
 - 'IP-CIDR,123.49.192.0/23,no-resolve'
 - 'IP-CIDR,123.49.195.0/24,no-resolve'
-- 'IP-CIDR,123.49.196.0/24,no-resolve'
 - 'IP-CIDR,123.49.224.0/21,no-resolve'
 - 'IP-CIDR,123.49.231.0/24,no-resolve'
 - 'IP-CIDR,123.49.232.0/22,no-resolve'
@@ -6927,7 +6914,6 @@ payload:
 - 'IP-CIDR,180.184.64.0/19,no-resolve'
 - 'IP-CIDR,180.184.96.0/21,no-resolve'
 - 'IP-CIDR,180.186.38.0/23,no-resolve'
-- 'IP-CIDR,180.186.38.0/24,no-resolve'
 - 'IP-CIDR,180.186.40.0/22,no-resolve'
 - 'IP-CIDR,180.186.44.0/24,no-resolve'
 - 'IP-CIDR,180.188.0.0/17,no-resolve'
@@ -9261,7 +9247,6 @@ payload:
 - 'IP-CIDR,211.136.0.0/13,no-resolve'
 - 'IP-CIDR,211.144.0.0/12,no-resolve'
 - 'IP-CIDR,211.144.0.0/13,no-resolve'
-- 'IP-CIDR,211.144.0.0/18,no-resolve'
 - 'IP-CIDR,211.144.0.0/19,no-resolve'
 - 'IP-CIDR,211.144.10.0/24,no-resolve'
 - 'IP-CIDR,211.144.100.0/22,no-resolve'
@@ -12264,7 +12249,6 @@ payload:
 - 'IP-CIDR6,2400:8840::/32,no-resolve'
 - 'IP-CIDR6,2400:8920::/32,no-resolve'
 - 'IP-CIDR6,2400:8980::/32,no-resolve'
-- 'IP-CIDR6,2400:89c0:1013::/48,no-resolve'
 - 'IP-CIDR6,2400:89c0::/32,no-resolve'
 - 'IP-CIDR6,2400:8be0::/32,no-resolve'
 - 'IP-CIDR6,2400:8ce0::/32,no-resolve'
@@ -12329,7 +12313,6 @@ payload:
 - 'IP-CIDR6,2400:a860:4::/46,no-resolve'
 - 'IP-CIDR6,2400:a860:8::/47,no-resolve'
 - 'IP-CIDR6,2400:a860::/32,no-resolve'
-- 'IP-CIDR6,2400:a860:a::/48,no-resolve'
 - 'IP-CIDR6,2400:a8a0::/32,no-resolve'
 - 'IP-CIDR6,2400:a8c0::/32,no-resolve'
 - 'IP-CIDR6,2400:a900::/32,no-resolve'
