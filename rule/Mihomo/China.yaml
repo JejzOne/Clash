@@ -1,13 +1,13 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-17 07:13:09
+# UPDATED: 2026-12-18 02:47:36
 # BEHAVIOR: classical
 # DOMAIN: 20
 # DOMAIN-SUFFIX: 6479
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 3818
+# IP-CIDR: 3817
 # IP-CIDR6: 4
 
 payload:
@@ -6619,9 +6619,8 @@ payload:
 - 'IP-CIDR,101.36.128.0/17,no-resolve'
 - 'IP-CIDR,101.36.64.0/20,no-resolve'
 - 'IP-CIDR,101.37.0.0/16,no-resolve'
-- 'IP-CIDR,101.39.0.0/16,no-resolve'
+- 'IP-CIDR,101.39.224.0/20,no-resolve'
 - 'IP-CIDR,101.4.0.0/14,no-resolve'
-- 'IP-CIDR,101.40.0.0/16,no-resolve'
 - 'IP-CIDR,101.42.0.0/15,no-resolve'
 - 'IP-CIDR,101.49.148.0/23,no-resolve'
 - 'IP-CIDR,101.49.206.0/23,no-resolve'
@@ -6656,6 +6655,7 @@ payload:
 - 'IP-CIDR,101.96.144.0/20,no-resolve'
 - 'IP-CIDR,101.96.192.0/18,no-resolve'
 - 'IP-CIDR,102.141.200.0/24,no-resolve'
+- 'IP-CIDR,102.220.89.0/24,no-resolve'
 - 'IP-CIDR,102.220.90.0/24,no-resolve'
 - 'IP-CIDR,103.1.168.0/22,no-resolve'
 - 'IP-CIDR,103.1.20.0/22,no-resolve'
@@ -9275,7 +9275,6 @@ payload:
 - 'IP-CIDR,211.154.0.0/19,no-resolve'
 - 'IP-CIDR,211.154.128.0/17,no-resolve'
 - 'IP-CIDR,211.154.64.0/19,no-resolve'
-- 'IP-CIDR,211.155.128.0/19,no-resolve'
 - 'IP-CIDR,211.155.16.0/20,no-resolve'
 - 'IP-CIDR,211.155.176.0/22,no-resolve'
 - 'IP-CIDR,211.155.184.0/21,no-resolve'
