@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-16 12:20:06
-# HOST: 1891
-# HOST-SUFFIX: 20230
+# UPDATED: 2026-12-18 16:14:30
+# HOST: 1857
+# HOST-SUFFIX: 20263
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 41
 # USER-AGENT: 2
@@ -208,9 +208,6 @@ HOST,avatars.dicebear.com,Global
 HOST,avatars.hubspot.net,Global
 HOST,axiecdn.axieinfinity.com,Global
 HOST,az700632.vo.msecnd.net,Global
-HOST,az764295.vo.msecnd.net,Global
-HOST,azure.microsoft.com,Global
-HOST,azuremarketplace.microsoft.com,Global
 HOST,b-tiles.locationiq.com,Global
 HOST,b.manufact.com,Global
 HOST,b.peatio.com,Global
@@ -236,9 +233,9 @@ HOST,blob.jortage.com,Global
 HOST,blob.sololearn.com,Global
 HOST,brand-sdk.kmsmep.com,Global
 HOST,brandwidgets.outtra.com,Global
+HOST,browser-intake-datadoghq.com,Global
 HOST,bucket.noy.asia,Global
 HOST,bucket1.notaku.so,Global
-HOST,builds.dotnet.microsoft.com,Global
 HOST,bundle.5gtb.com,Global
 HOST,bundle.9gtb.com,Global
 HOST,bundle.dyn-rev.app,Global
@@ -725,7 +722,6 @@ HOST,content.powerapps.com,Global
 HOST,content.presspage.com,Global
 HOST,content.wepik.com,Global
 HOST,conversiongorilla.com,Global
-HOST,copilotprodattachments.blob.core.windows.net,Global
 HOST,corp-backend.brevo.com,Global
 HOST,cors-proxy.htmldriven.com,Global
 HOST,courses.myecnu.org,Global
@@ -735,7 +731,6 @@ HOST,cpp-content.bhn.cards,Global
 HOST,craftassets.unraid.net,Global
 HOST,creativajs.altervista.org,Global
 HOST,creative.eizzih.com,Global
-HOST,crl.microsoft.com,Global
 HOST,crl.versign.net,Global
 HOST,crl3.digicert.com,Global
 HOST,crossborder-integration.global-e.com,Global
@@ -769,7 +764,6 @@ HOST,design.keyoxide.org,Global
 HOST,designsystem.brevo.com,Global
 HOST,detectportal.brave-http-only.com,Global
 HOST,dev.visualwebsiteoptimizer.com,Global
-HOST,developer.microsoft.com,Global
 HOST,devicons.railway.com,Global
 HOST,devnull.perfops.net,Global
 HOST,digitalhub.fifa.com,Global
@@ -990,7 +984,6 @@ HOST,images.loox.io,Global
 HOST,images.mathworks.com,Global
 HOST,images.mattel.net,Global
 HOST,images.microcms-assets.io,Global
-HOST,images.mobilism.org,Global
 HOST,images.moegoat.com,Global
 HOST,images.moovitapp.com,Global
 HOST,images.motion.dev,Global
@@ -1255,7 +1248,6 @@ HOST,moderate.cleantalk.org,Global
 HOST,modules.kernelsu.org,Global
 HOST,momentjs.com,Global
 HOST,mparticle.weather.com,Global
-HOST,mscrl.microsoft.com,Global
 HOST,mta.newfold.com,Global
 HOST,mui.com,Global
 HOST,mweb-cdn.karousell.com,Global
@@ -1286,7 +1278,6 @@ HOST,o.n1mp.org,Global
 HOST,oaos-resources.allstate.com,Global
 HOST,objects.hit.moe,Global
 HOST,ocsp.digicert.com,Global
-HOST,ocsp.microsoft.com,Global
 HOST,oneocsp.microsoft.com,Global
 HOST,ood.opsource.net,Global
 HOST,ooo.0o0.ooo,Global
@@ -1305,7 +1296,6 @@ HOST,p.sda1.dev,Global
 HOST,p16-hera-sg.larksuitecdn.com,Global
 HOST,p16-hera-va.larksuitecdn.com,Global
 HOST,pa1.aninoapps.com,Global
-HOST,packages.microsoft.com,Global
 HOST,patterns.hiive.cloud,Global
 HOST,pbs-prod.linustechtips.com,Global
 HOST,pbs.floatplane.com,Global
@@ -1349,27 +1339,6 @@ HOST,previews.fleek.co,Global
 HOST,pro2-ui-assets-s3-fy.myportfolio.com,Global
 HOST,prod-images.rippling.com,Global
 HOST,prod.addictinggames.com,Global
-HOST,prodforza.blob.core.windows.net,Global
-HOST,productionresultssa0.blob.core.windows.net,Global
-HOST,productionresultssa1.blob.core.windows.net,Global
-HOST,productionresultssa10.blob.core.windows.net,Global
-HOST,productionresultssa11.blob.core.windows.net,Global
-HOST,productionresultssa12.blob.core.windows.net,Global
-HOST,productionresultssa13.blob.core.windows.net,Global
-HOST,productionresultssa14.blob.core.windows.net,Global
-HOST,productionresultssa15.blob.core.windows.net,Global
-HOST,productionresultssa16.blob.core.windows.net,Global
-HOST,productionresultssa17.blob.core.windows.net,Global
-HOST,productionresultssa18.blob.core.windows.net,Global
-HOST,productionresultssa19.blob.core.windows.net,Global
-HOST,productionresultssa2.blob.core.windows.net,Global
-HOST,productionresultssa3.blob.core.windows.net,Global
-HOST,productionresultssa4.blob.core.windows.net,Global
-HOST,productionresultssa5.blob.core.windows.net,Global
-HOST,productionresultssa6.blob.core.windows.net,Global
-HOST,productionresultssa7.blob.core.windows.net,Global
-HOST,productionresultssa8.blob.core.windows.net,Global
-HOST,productionresultssa9.blob.core.windows.net,Global
 HOST,proxy.beyondwords.io,Global
 HOST,proxy.csidetm.com,Global
 HOST,public-assets.typeform.com,Global
@@ -1838,8 +1807,6 @@ HOST,video.cdnbye.com,Global
 HOST,videos.elephas.app,Global
 HOST,videos2.edclub.com,Global
 HOST,vip.dytt-img.com,Global
-HOST,vscode.blob.core.windows.net,Global
-HOST,vscode.search.windows.net,Global
 HOST,vsmarketplacebadge.apphb.com,Global
 HOST,vte-eu.readspeaker.com,Global
 HOST,vuejs.org,Global
@@ -1892,7 +1859,6 @@ HOST,ww2.justanswer.com,Global
 HOST,www-res.cablelabs.com,Global
 HOST,www.envoyproxy.io,Global
 HOST,www.fumadocs.dev,Global
-HOST,www.microsoft.com,Global
 HOST,www.pngmart.com,Global
 HOST,www.tbstat.com,Global
 HOST,www.typescriptlang.org,Global
@@ -2610,7 +2576,11 @@ HOST-SUFFIX,adobetechcommcallback.com,Global
 HOST-SUFFIX,adobetechcommdemo.com,Global
 HOST-SUFFIX,adobexdplatform.com,Global
 HOST-SUFFIX,adorevids.com,Global
+HOST-SUFFIX,ads-pixiv.net,Global
+HOST-SUFFIX,adsadvisor.io,Global
 HOST-SUFFIX,adsense.com,Global
+HOST-SUFFIX,adsensecustomsearchads.com,Global
+HOST-SUFFIX,adsenseformobileapps.com,Global
 HOST-SUFFIX,adskcloud.com,Global
 HOST-SUFFIX,adskcloud.net,Global
 HOST-SUFFIX,adskeng.net,Global
@@ -2675,6 +2645,10 @@ HOST-SUFFIX,advanscene.com,Global
 HOST-SUFFIX,adventofcode.com,Global
 HOST-SUFFIX,adventuresbydisney.com,Global
 HOST-SUFFIX,advertfan.com,Global
+HOST-SUFFIX,advertiserscommunity.com,Global
+HOST-SUFFIX,adwords-community.com,Global
+HOST-SUFFIX,adwords.com,Global
+HOST-SUFFIX,adwordsexpress.com,Global
 HOST-SUFFIX,adx.promo,Global
 HOST-SUFFIX,aebn.com,Global
 HOST-SUFFIX,aecexcellence.com,Global
@@ -3248,6 +3222,8 @@ HOST-SUFFIX,aplestore.com,Global
 HOST-SUFFIX,aplleipods.com,Global
 HOST-SUFFIX,apnews.com,Global
 HOST-SUFFIX,apole.com,Global
+HOST-SUFFIX,app-ads-services.com,Global
+HOST-SUFFIX,app-analytics-services-att.com,Global
 HOST-SUFFIX,app-analytics-services.com,Global
 HOST-SUFFIX,app-dynamics.com,Global
 HOST-SUFFIX,app-measurement-cn.com,Global
@@ -4757,6 +4733,7 @@ HOST-SUFFIX,binancezh.top,Global
 HOST-SUFFIX,bing.com,Global
 HOST-SUFFIX,bing.net,Global
 HOST-SUFFIX,bing123.com,Global
+HOST-SUFFIX,bingads.com,Global
 HOST-SUFFIX,bingagencyawards.com,Global
 HOST-SUFFIX,bingapis.com,Global
 HOST-SUFFIX,bingapistatistics.com,Global
@@ -4930,6 +4907,7 @@ HOST-SUFFIX,blue-plus.net,Global
 HOST-SUFFIX,bluefootcms.com,Global
 HOST-SUFFIX,bluehatil.com,Global
 HOST-SUFFIX,bluehatnights.com,Global
+HOST-SUFFIX,bluekai.com,Global
 HOST-SUFFIX,bluemix.com,Global
 HOST-SUFFIX,bluemix.net,Global
 HOST-SUFFIX,bluestacks.com,Global
@@ -5405,6 +5383,7 @@ HOST-SUFFIX,bromo.com,Global
 HOST-SUFFIX,bronto.com,Global
 HOST-SUFFIX,brotli.org,Global
 HOST-SUFFIX,brourou.com,Global
+HOST-SUFFIX,browser.events.data.msn.cn,Global
 HOST-SUFFIX,browser.run,Global
 HOST-SUFFIX,brutalbdsmtube.com,Global
 HOST-SUFFIX,brutalfetish.com,Global
@@ -7475,6 +7454,8 @@ HOST-SUFFIX,dotvpn.com,Global
 HOST-SUFFIX,doub.io,Global
 HOST-SUFFIX,doubibackup.com,Global
 HOST-SUFFIX,doubiyunbackup.com,Global
+HOST-SUFFIX,doubleclick.cn,Global
+HOST-SUFFIX,doubleclick.com,Global
 HOST-SUFFIX,doublethinklab.org,Global
 HOST-SUFFIX,douchi.space,Global
 HOST-SUFFIX,doufurufabu.xyz,Global
@@ -11348,6 +11329,7 @@ HOST-SUFFIX,iloveimg.com,Global
 HOST-SUFFIX,iloveinterracial.com,Global
 HOST-SUFFIX,ilovelongtoes.com,Global
 HOST-SUFFIX,ilovexs.com,Global
+HOST-SUFFIX,im-apps.net,Global
 HOST-SUFFIX,imac-apple.com,Global
 HOST-SUFFIX,imac-applecomputer.com,Global
 HOST-SUFFIX,imac.co,Global
@@ -12705,6 +12687,7 @@ HOST-SUFFIX,labo.wovs.tk,Global
 HOST-SUFFIX,laby.net,Global
 HOST-SUFFIX,lacomics.org,Global
 HOST-SUFFIX,ladies.com,Global
+HOST-SUFFIX,ladsp.com,Global
 HOST-SUFFIX,ladybaba.net,Global
 HOST-SUFFIX,ladyboygold.com,Global
 HOST-SUFFIX,lagranepoca.com,Global
@@ -13696,6 +13679,7 @@ HOST-SUFFIX,microsoft.uz,Global
 HOST-SUFFIX,microsoft365.com,Global
 HOST-SUFFIX,microsoftaccountguard.com,Global
 HOST-SUFFIX,microsoftadc.com,Global
+HOST-SUFFIX,microsoftads.com,Global
 HOST-SUFFIX,microsoftadvertising.com,Global
 HOST-SUFFIX,microsoftadvertisingregionalawards.com,Global
 HOST-SUFFIX,microsoftaffiliates.com,Global
@@ -14061,6 +14045,7 @@ HOST-SUFFIX,mobileinternational.com,Global
 HOST-SUFFIX,mobilemarketo.com,Global
 HOST-SUFFIX,mobileview.page,Global
 HOST-SUFFIX,mobilevrxxx.com,Global
+HOST-SUFFIX,mobilism.org,Global
 HOST-SUFFIX,mobilius.top,Global
 HOST-SUFFIX,mobmyanmar.com,Global
 HOST-SUFFIX,mochajs.org,Global
@@ -14315,6 +14300,7 @@ HOST-SUFFIX,ms-studiosmedia.com,Global
 HOST-SUFFIX,ms365surfaceoffer.com,Global
 HOST-SUFFIX,ms4dre.com,Global
 HOST-SUFFIX,msa-it.org,Global
+HOST-SUFFIX,msads.net,Global
 HOST-SUFFIX,msappproxy.net,Global
 HOST-SUFFIX,msauthimages.net,Global
 HOST-SUFFIX,mschallenge2018.com,Global
@@ -14428,6 +14414,7 @@ HOST-SUFFIX,my3dhentai.com,Global
 HOST-SUFFIX,my45.com,Global
 HOST-SUFFIX,my9nj.com,Global
 HOST-SUFFIX,myaccountglobalcash.com,Global
+HOST-SUFFIX,myadx.net,Global
 HOST-SUFFIX,myamateurgirls.net,Global
 HOST-SUFFIX,myamateurtv.com,Global
 HOST-SUFFIX,myanalytics.cdn.office.net,Global
@@ -16610,6 +16597,7 @@ HOST-SUFFIX,quovadisglobal.com,Global
 HOST-SUFFIX,quran.com,Global
 HOST-SUFFIX,qutebrowser.org,Global
 HOST-SUFFIX,qwant.com,Global
+HOST-SUFFIX,qwapi.com,Global
 HOST-SUFFIX,qwen.com,Global
 HOST-SUFFIX,qysg.cc,Global
 HOST-SUFFIX,qysg7.buzz,Global
@@ -17235,6 +17223,8 @@ HOST-SUFFIX,salesforceiq.com,Global
 HOST-SUFFIX,salesforceliveagent.com,Global
 HOST-SUFFIX,salesforcemarketingcloud.com,Global
 HOST-SUFFIX,samsung.com,Global
+HOST-SUFFIX,samsungadhub.com,Global
+HOST-SUFFIX,samsungads.com,Global
 HOST-SUFFIX,samsungapps.com,Global
 HOST-SUFFIX,samsungcloud.com,Global
 HOST-SUFFIX,samsungconsent.com,Global
@@ -17471,6 +17461,7 @@ HOST-SUFFIX,services-apple.net,Global
 HOST-SUFFIX,services-exchange.com,Global
 HOST-SUFFIX,serviceshp.com,Global
 HOST-SUFFIX,servicetalk.io,Global
+HOST-SUFFIX,serving-sys.com,Global
 HOST-SUFFIX,sesawe.net,Global
 HOST-SUFFIX,seselah.com,Global
 HOST-SUFFIX,sesenovel.com,Global
@@ -18014,6 +18005,7 @@ HOST-SUFFIX,sn-esp.site,Global
 HOST-SUFFIX,snap-dev.net,Global
 HOST-SUFFIX,snap-telemetry.io,Global
 HOST-SUFFIX,snap.com,Global
+HOST-SUFFIX,snapads.com,Global
 HOST-SUFFIX,snapchat.com,Global
 HOST-SUFFIX,snapcraft.io,Global
 HOST-SUFFIX,snapdragon.cn,Global
@@ -18040,6 +18032,7 @@ HOST-SUFFIX,sobees.com,Global
 HOST-SUFFIX,socailcam.com,Global
 HOST-SUFFIX,socalbmw.com,Global
 HOST-SUFFIX,soccermatchpass.com,Global
+HOST-SUFFIX,socdm.com,Global
 HOST-SUFFIX,social,Global
 HOST-SUFFIX,social.com,Global
 HOST-SUFFIX,social.edu.ci,Global
@@ -19500,6 +19493,7 @@ HOST-SUFFIX,tubegalore.com,Global
 HOST-SUFFIX,tubeislam.com,Global
 HOST-SUFFIX,tubelombia.net,Global
 HOST-SUFFIX,tubemature.tv,Global
+HOST-SUFFIX,tubemogul.com,Global
 HOST-SUFFIX,tubemovies4k.com,Global
 HOST-SUFFIX,tubeorigin.com,Global
 HOST-SUFFIX,tubepatrol.org,Global
@@ -20734,6 +20728,8 @@ HOST-SUFFIX,websnapr.com,Global
 HOST-SUFFIX,webtoons.com,Global
 HOST-SUFFIX,webtoonscorp.com,Global
 HOST-SUFFIX,webtype.com,Global
+HOST-SUFFIX,webvisor.com,Global
+HOST-SUFFIX,webvisor.org,Global
 HOST-SUFFIX,webwarper.net,Global
 HOST-SUFFIX,wechatlawsuit.com,Global
 HOST-SUFFIX,weebly.com,Global
@@ -21629,6 +21625,7 @@ HOST-SUFFIX,y2mate.com,Global
 HOST-SUFFIX,ya.cc,Global
 HOST-SUFFIX,yaddal.tv,Global
 HOST-SUFFIX,yadori.club,Global
+HOST-SUFFIX,yads.tech,Global
 HOST-SUFFIX,yaeby.info,Global
 HOST-SUFFIX,yaeby.pro,Global
 HOST-SUFFIX,yahoo.ae,Global
@@ -21762,7 +21759,9 @@ HOST-SUFFIX,yandexcloud.net,Global
 HOST-SUFFIX,yandexcom.net,Global
 HOST-SUFFIX,yandexdataschool.com,Global
 HOST-SUFFIX,yandexgo.com,Global
+HOST-SUFFIX,yandexmetrica.com,Global
 HOST-SUFFIX,yandexwebcache.net,Global
+HOST-SUFFIX,yango-ads.com,Global
 HOST-SUFFIX,yango-b2b.com,Global
 HOST-SUFFIX,yango-team.com,Global
 HOST-SUFFIX,yango-tech.com,Global
