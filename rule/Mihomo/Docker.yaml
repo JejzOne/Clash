@@ -17,4 +17,3 @@ payload:
 - 'DOMAIN-SUFFIX,docker.io'
 - 'DOMAIN-SUFFIX,dockerhub.com'
 - 'DOMAIN-SUFFIX,dockerstatic.com'
-- 'DOMAIN-KEYWORD,docker'
