@@ -1,0 +1,17 @@
+# NAME: Docker
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:23:58
+# HOST: 5
+# HOST-SUFFIX: 5
+
+HOST,d1q6f0aelx0por.cloudfront.net,Docker
+HOST,d2wy8f7a9ursnm.cloudfront.net,Docker
+HOST,d36jcksde1wxzq.cloudfront.net,Docker
+HOST,docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com,Docker
+HOST,docker-pinata-support.s3.amazonaws.com,Docker
+HOST-SUFFIX,compose-spec.io,Docker
+HOST-SUFFIX,docker.com,Docker
+HOST-SUFFIX,docker.io,Docker
+HOST-SUFFIX,dockerhub.com,Docker
+HOST-SUFFIX,dockerstatic.com,Docker
