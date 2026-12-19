@@ -1,4 +1,7 @@
-# 🔥自定义国外规则
+# SideStore
+DOMAIN-SUFFIX,gsa.apple.com
+DOMAIN-SUFFIX,developerservices2.apple.com
+
 DOMAIN-SUFFIX,sm.ms
 DOMAIN-SUFFIX,eu.org
 DOMAIN-SUFFIX,fs1.app
@@ -20,11 +23,9 @@ DOMAIN-KEYWORD,888862
 DOMAIN-KEYWORD,argotunnel
 DOMAIN-KEYWORD,magicrule
 
-# SideStore
-DOMAIN-SUFFIX,gsa.apple.com
-DOMAIN-SUFFIX,developerservices2.apple.com
 
 
+# 🔥自定义国外规则
 # Jejz  自定义国外规则 制作 by Jejz  TG频道：https://t.me/Jejz_168
 # PROCESS-NAME,curl,DIRECT #匹配路由自身进程(curl直连)
 # DOMAIN-SUFFIX,google.com,Proxy #匹配域名后缀(交由Proxy代理服务器组)
