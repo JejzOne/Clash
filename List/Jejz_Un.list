@@ -21,8 +21,8 @@ DOMAIN-KEYWORD,argotunnel
 DOMAIN-KEYWORD,magicrule
 
 # SideStore
-# DOMAIN-SUFFIX,gsa.apple.com
-# DOMAIN-SUFFIX,developerservices2.apple.com
+DOMAIN-SUFFIX,gsa.apple.com
+DOMAIN-SUFFIX,developerservices2.apple.com
 
 
 # Jejz  自定义国外规则 制作 by Jejz  TG频道：https://t.me/Jejz_168
