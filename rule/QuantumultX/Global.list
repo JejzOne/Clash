@@ -1,9 +1,9 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-18 16:14:30
+# UPDATED: 2026-12-19 08:02:30
 # HOST: 1857
-# HOST-SUFFIX: 20263
+# HOST-SUFFIX: 20264
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 41
 # USER-AGENT: 2
@@ -11910,6 +11910,7 @@ HOST-SUFFIX,itisatrap.org,Global
 HOST-SUFFIX,itnel.com,Global
 HOST-SUFFIX,itools.info,Global
 HOST-SUFFIX,itripto.com,Global
+HOST-SUFFIX,itsacg.com,Global
 HOST-SUFFIX,itsbetterwhenyouwinit.com,Global
 HOST-SUFFIX,itsfuck.com,Global
 HOST-SUFFIX,itshidden.com,Global

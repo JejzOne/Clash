@@ -1,10 +1,10 @@
 # NAME: Global
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-18 16:14:41
+# UPDATED: 2026-12-19 08:02:41
 # BEHAVIOR: classical
 # DOMAIN: 1857
-# DOMAIN-SUFFIX: 20263
+# DOMAIN-SUFFIX: 20264
 # DOMAIN-KEYWORD: 41
 # DOMAIN-WILDCARD: 61
 # PROCESS-NAME: 8
@@ -11912,6 +11912,7 @@ payload:
 - 'DOMAIN-SUFFIX,itnel.com'
 - 'DOMAIN-SUFFIX,itools.info'
 - 'DOMAIN-SUFFIX,itripto.com'
+- 'DOMAIN-SUFFIX,itsacg.com'
 - 'DOMAIN-SUFFIX,itsbetterwhenyouwinit.com'
 - 'DOMAIN-SUFFIX,itsfuck.com'
 - 'DOMAIN-SUFFIX,itshidden.com'

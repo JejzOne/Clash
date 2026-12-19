@@ -1,9 +1,9 @@
 # NAME: YouTube
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:17:58
+# UPDATED: 2026-12-19 01:32:32
 # HOST: 3
-# HOST-SUFFIX: 180
+# HOST-SUFFIX: 181
 # HOST-WILDCARD: 3
 # HOST-KEYWORD: 1
 # USER-AGENT: 2
@@ -23,6 +23,7 @@ HOST-SUFFIX,video.google.com,YouTube
 HOST-SUFFIX,wide-youtube.l.google.com,YouTube
 HOST-SUFFIX,withyoutube.com,YouTube
 HOST-SUFFIX,youtu.be,YouTube
+HOST-SUFFIX,youtube-3rd-party.com,YouTube
 HOST-SUFFIX,youtube-nocookie.com,YouTube
 HOST-SUFFIX,youtube-ui.l.google.com,YouTube
 HOST-SUFFIX,youtube.ae,YouTube

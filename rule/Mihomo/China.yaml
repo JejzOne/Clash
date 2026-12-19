@@ -1,13 +1,13 @@
 # NAME: China
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-18 16:31:23
+# UPDATED: 2026-12-19 06:14:43
 # BEHAVIOR: classical
 # DOMAIN: 20
 # DOMAIN-SUFFIX: 6479
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 3818
+# IP-CIDR: 3819
 # IP-CIDR6: 4
 
 payload:
@@ -6805,6 +6805,7 @@ payload:
 - 'IP-CIDR,103.196.88.0/21,no-resolve'
 - 'IP-CIDR,103.197.228.0/22,no-resolve'
 - 'IP-CIDR,103.198.124.0/22,no-resolve'
+- 'IP-CIDR,103.198.60.0/23,no-resolve'
 - 'IP-CIDR,103.2.108.0/22,no-resolve'
 - 'IP-CIDR,103.2.208.0/22,no-resolve'
 - 'IP-CIDR,103.20.112.0/22,no-resolve'

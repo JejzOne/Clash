@@ -1,9 +1,9 @@
 # NAME: ChinaIPs
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-18 19:08:33
+# UPDATED: 2026-12-19 03:07:05
 # BEHAVIOR: classical
-# IP-CIDR: 11955
+# IP-CIDR: 11956
 # IP-CIDR6: 4082
 # IP-ASN: 5076
 
@@ -1350,6 +1350,7 @@ payload:
 - 'IP-CIDR,103.198.243.0/24,no-resolve'
 - 'IP-CIDR,103.198.244.0/22,no-resolve'
 - 'IP-CIDR,103.198.60.0/22,no-resolve'
+- 'IP-CIDR,103.198.60.0/23,no-resolve'
 - 'IP-CIDR,103.198.64.0/22,no-resolve'
 - 'IP-CIDR,103.198.72.0/22,no-resolve'
 - 'IP-CIDR,103.199.164.0/22,no-resolve'
