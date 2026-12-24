@@ -1,8 +1,8 @@
 # NAME: Telegram
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:21:52
-# HOST-SUFFIX: 24
+# UPDATED: 2026-12-23 23:06:46
+# HOST-SUFFIX: 26
 # HOST-KEYWORD: 1
 # IP-CIDR: 25
 # IP6-CIDR: 7
@@ -11,9 +11,11 @@
 HOST-SUFFIX,cdn-telegram.org,Telegram
 HOST-SUFFIX,comments.app,Telegram
 HOST-SUFFIX,contest.com,Telegram
+HOST-SUFFIX,contest.dev,Telegram
 HOST-SUFFIX,fragment.com,Telegram
 HOST-SUFFIX,graph.org,Telegram
 HOST-SUFFIX,legra.ph,Telegram
+HOST-SUFFIX,magic.org,Telegram
 HOST-SUFFIX,quiz.directory,Telegram
 HOST-SUFFIX,stel.com,Telegram
 HOST-SUFFIX,t.me,Telegram

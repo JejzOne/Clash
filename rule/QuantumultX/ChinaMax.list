@@ -1,13 +1,13 @@
 # NAME: ChinaMax(国内网站/IP合集)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 16:24:29
+# UPDATED: 2026-12-24 02:16:02
 # HOST: 190
-# HOST-SUFFIX: 15220
+# HOST-SUFFIX: 15225
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 13
 # USER-AGENT: 57
-# IP-CIDR: 12519
+# IP-CIDR: 12529
 # IP6-CIDR: 5001
 # IP-ASN: 5076
 
@@ -6138,6 +6138,7 @@ HOST-SUFFIX,hitfm.cn,ChinaMax
 HOST-SUFFIX,hitv.com,ChinaMax
 HOST-SUFFIX,hiu58.cn,ChinaMax
 HOST-SUFFIX,hiveshared.com,ChinaMax
+HOST-SUFFIX,hivoice.cn,ChinaMax
 HOST-SUFFIX,hiwifi.com,ChinaMax
 HOST-SUFFIX,hixiaoe.com,ChinaMax
 HOST-SUFFIX,hiyd.com,ChinaMax
@@ -8499,6 +8500,7 @@ HOST-SUFFIX,marscode.com,ChinaMax
 HOST-SUFFIX,marscode.com.cn,ChinaMax
 HOST-SUFFIX,marshotspot.com,ChinaMax
 HOST-SUFFIX,marvelunlimitedresources.com,ChinaMax
+HOST-SUFFIX,marvis.qq.com,ChinaMax
 HOST-SUFFIX,mashangfangxin.com,ChinaMax
 HOST-SUFFIX,mashort.cn,ChinaMax
 HOST-SUFFIX,matocloud.com,ChinaMax
@@ -8731,6 +8733,8 @@ HOST-SUFFIX,mileweb.com,ChinaMax
 HOST-SUFFIX,miliao.com,ChinaMax
 HOST-SUFFIX,milliant.com,ChinaMax
 HOST-SUFFIX,miloli.info,ChinaMax
+HOST-SUFFIX,mimo.mi.com,ChinaMax
+HOST-SUFFIX,mimo.xiaomi.com,ChinaMax
 HOST-SUFFIX,minapp.com,ChinaMax
 HOST-SUFFIX,mincdn.com,ChinaMax
 HOST-SUFFIX,mindspore.cn,ChinaMax
@@ -13746,6 +13750,7 @@ HOST-SUFFIX,wenxiaozhan.cn,ChinaMax
 HOST-SUFFIX,wenxiaozhan.com,ChinaMax
 HOST-SUFFIX,wenxiaozhan.net,ChinaMax
 HOST-SUFFIX,wenxin-ge.com,ChinaMax
+HOST-SUFFIX,wenxin.baidu.com,ChinaMax
 HOST-SUFFIX,wenyupages.com,ChinaMax
 HOST-SUFFIX,wenzhouchayuan.com,ChinaMax
 HOST-SUFFIX,wenzhoumajiang.com,ChinaMax
@@ -14707,7 +14712,6 @@ HOST-SUFFIX,yixi.tv,ChinaMax
 HOST-SUFFIX,yixia.com,ChinaMax
 HOST-SUFFIX,yixiatong.com,ChinaMax
 HOST-SUFFIX,yixun.com,ChinaMax
-HOST-SUFFIX,yiyan.baidu.com,ChinaMax
 HOST-SUFFIX,yiyaojd.com,ChinaMax
 HOST-SUFFIX,yiyouliao.com,ChinaMax
 HOST-SUFFIX,yizhibo.com,ChinaMax
@@ -14978,6 +14982,7 @@ HOST-SUFFIX,yunxinvcloud.com,ChinaMax
 HOST-SUFFIX,yunxinvideo.com,ChinaMax
 HOST-SUFFIX,yunxiu.com,ChinaMax
 HOST-SUFFIX,yunzhijia.com,ChinaMax
+HOST-SUFFIX,yunzhisheng.cn,ChinaMax
 HOST-SUFFIX,yunzhuxue.com,ChinaMax
 HOST-SUFFIX,yupao.com,ChinaMax
 HOST-SUFFIX,yupaowang.com,ChinaMax
@@ -17426,6 +17431,7 @@ IP-CIDR,103.239.184.0/22,ChinaMax
 IP-CIDR,103.239.192.0/21,ChinaMax
 IP-CIDR,103.239.192.0/22,ChinaMax
 IP-CIDR,103.239.204.0/22,ChinaMax
+IP-CIDR,103.239.204.0/23,ChinaMax
 IP-CIDR,103.239.208.0/22,ChinaMax
 IP-CIDR,103.239.224.0/22,ChinaMax
 IP-CIDR,103.239.244.0/22,ChinaMax
@@ -21692,6 +21698,12 @@ IP-CIDR,136.0.133.0/24,ChinaMax
 IP-CIDR,136.175.177.145/32,ChinaMax
 IP-CIDR,137.59.59.0/24,ChinaMax
 IP-CIDR,137.59.88.0/22,ChinaMax
+IP-CIDR,138.113.127.0/24,ChinaMax
+IP-CIDR,138.113.30.0/24,ChinaMax
+IP-CIDR,138.113.40.0/24,ChinaMax
+IP-CIDR,138.113.59.0/24,ChinaMax
+IP-CIDR,138.113.94.0/24,ChinaMax
+IP-CIDR,138.113.96.0/22,ChinaMax
 IP-CIDR,138.124.104.0/23,ChinaMax
 IP-CIDR,138.124.106.0/24,ChinaMax
 IP-CIDR,138.124.17.0/24,ChinaMax
@@ -22200,6 +22212,7 @@ IP-CIDR,157.167.236.5/32,ChinaMax
 IP-CIDR,157.167.236.51/32,ChinaMax
 IP-CIDR,157.167.236.6/32,ChinaMax
 IP-CIDR,157.18.0.0/16,ChinaMax
+IP-CIDR,157.185.138.0/24,ChinaMax
 IP-CIDR,157.185.172.0/24,ChinaMax
 IP-CIDR,157.185.176.0/24,ChinaMax
 IP-CIDR,157.185.179.0/24,ChinaMax
@@ -27031,6 +27044,8 @@ IP-CIDR,43.255.200.0/22,ChinaMax
 IP-CIDR,43.255.208.0/21,ChinaMax
 IP-CIDR,43.255.224.0/21,ChinaMax
 IP-CIDR,43.255.224.0/22,ChinaMax
+IP-CIDR,43.255.229.0/24,ChinaMax
+IP-CIDR,43.255.230.0/23,ChinaMax
 IP-CIDR,43.255.232.0/22,ChinaMax
 IP-CIDR,43.255.244.0/22,ChinaMax
 IP-CIDR,43.255.48.0/22,ChinaMax

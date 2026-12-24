@@ -1,9 +1,9 @@
 # NAME: Telegram
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:21:52
+# UPDATED: 2026-12-23 23:06:47
 # BEHAVIOR: classical
-# DOMAIN-SUFFIX: 24
+# DOMAIN-SUFFIX: 26
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 25
 # IP-CIDR6: 7
@@ -14,9 +14,11 @@ payload:
 - 'DOMAIN-SUFFIX,cdn-telegram.org'
 - 'DOMAIN-SUFFIX,comments.app'
 - 'DOMAIN-SUFFIX,contest.com'
+- 'DOMAIN-SUFFIX,contest.dev'
 - 'DOMAIN-SUFFIX,fragment.com'
 - 'DOMAIN-SUFFIX,graph.org'
 - 'DOMAIN-SUFFIX,legra.ph'
+- 'DOMAIN-SUFFIX,magic.org'
 - 'DOMAIN-SUFFIX,quiz.directory'
 - 'DOMAIN-SUFFIX,stel.com'
 - 'DOMAIN-SUFFIX,t.me'

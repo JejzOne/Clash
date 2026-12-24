@@ -1,13 +1,13 @@
 # NAME: ChinaMax(国内网站/IP合集)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 16:24:57
+# UPDATED: 2026-12-24 02:16:27
 # BEHAVIOR: classical
 # DOMAIN: 190
-# DOMAIN-SUFFIX: 15220
+# DOMAIN-SUFFIX: 15225
 # DOMAIN-KEYWORD: 13
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 12519
+# IP-CIDR: 12529
 # IP-CIDR6: 5001
 # IP-ASN: 5076
 # PROCESS-NAME: 9
@@ -6140,6 +6140,7 @@ payload:
 - 'DOMAIN-SUFFIX,hitv.com'
 - 'DOMAIN-SUFFIX,hiu58.cn'
 - 'DOMAIN-SUFFIX,hiveshared.com'
+- 'DOMAIN-SUFFIX,hivoice.cn'
 - 'DOMAIN-SUFFIX,hiwifi.com'
 - 'DOMAIN-SUFFIX,hixiaoe.com'
 - 'DOMAIN-SUFFIX,hiyd.com'
@@ -8501,6 +8502,7 @@ payload:
 - 'DOMAIN-SUFFIX,marscode.com.cn'
 - 'DOMAIN-SUFFIX,marshotspot.com'
 - 'DOMAIN-SUFFIX,marvelunlimitedresources.com'
+- 'DOMAIN-SUFFIX,marvis.qq.com'
 - 'DOMAIN-SUFFIX,mashangfangxin.com'
 - 'DOMAIN-SUFFIX,mashort.cn'
 - 'DOMAIN-SUFFIX,matocloud.com'
@@ -8733,6 +8735,8 @@ payload:
 - 'DOMAIN-SUFFIX,miliao.com'
 - 'DOMAIN-SUFFIX,milliant.com'
 - 'DOMAIN-SUFFIX,miloli.info'
+- 'DOMAIN-SUFFIX,mimo.mi.com'
+- 'DOMAIN-SUFFIX,mimo.xiaomi.com'
 - 'DOMAIN-SUFFIX,minapp.com'
 - 'DOMAIN-SUFFIX,mincdn.com'
 - 'DOMAIN-SUFFIX,mindspore.cn'
@@ -13748,6 +13752,7 @@ payload:
 - 'DOMAIN-SUFFIX,wenxiaozhan.com'
 - 'DOMAIN-SUFFIX,wenxiaozhan.net'
 - 'DOMAIN-SUFFIX,wenxin-ge.com'
+- 'DOMAIN-SUFFIX,wenxin.baidu.com'
 - 'DOMAIN-SUFFIX,wenyupages.com'
 - 'DOMAIN-SUFFIX,wenzhouchayuan.com'
 - 'DOMAIN-SUFFIX,wenzhoumajiang.com'
@@ -14709,7 +14714,6 @@ payload:
 - 'DOMAIN-SUFFIX,yixia.com'
 - 'DOMAIN-SUFFIX,yixiatong.com'
 - 'DOMAIN-SUFFIX,yixun.com'
-- 'DOMAIN-SUFFIX,yiyan.baidu.com'
 - 'DOMAIN-SUFFIX,yiyaojd.com'
 - 'DOMAIN-SUFFIX,yiyouliao.com'
 - 'DOMAIN-SUFFIX,yizhibo.com'
@@ -14980,6 +14984,7 @@ payload:
 - 'DOMAIN-SUFFIX,yunxinvideo.com'
 - 'DOMAIN-SUFFIX,yunxiu.com'
 - 'DOMAIN-SUFFIX,yunzhijia.com'
+- 'DOMAIN-SUFFIX,yunzhisheng.cn'
 - 'DOMAIN-SUFFIX,yunzhuxue.com'
 - 'DOMAIN-SUFFIX,yupao.com'
 - 'DOMAIN-SUFFIX,yupaowang.com'
@@ -17371,6 +17376,7 @@ payload:
 - 'IP-CIDR,103.239.192.0/21,no-resolve'
 - 'IP-CIDR,103.239.192.0/22,no-resolve'
 - 'IP-CIDR,103.239.204.0/22,no-resolve'
+- 'IP-CIDR,103.239.204.0/23,no-resolve'
 - 'IP-CIDR,103.239.208.0/22,no-resolve'
 - 'IP-CIDR,103.239.224.0/22,no-resolve'
 - 'IP-CIDR,103.239.244.0/22,no-resolve'
@@ -21637,6 +21643,12 @@ payload:
 - 'IP-CIDR,136.175.177.145/32,no-resolve'
 - 'IP-CIDR,137.59.59.0/24,no-resolve'
 - 'IP-CIDR,137.59.88.0/22,no-resolve'
+- 'IP-CIDR,138.113.127.0/24,no-resolve'
+- 'IP-CIDR,138.113.30.0/24,no-resolve'
+- 'IP-CIDR,138.113.40.0/24,no-resolve'
+- 'IP-CIDR,138.113.59.0/24,no-resolve'
+- 'IP-CIDR,138.113.94.0/24,no-resolve'
+- 'IP-CIDR,138.113.96.0/22,no-resolve'
 - 'IP-CIDR,138.124.104.0/23,no-resolve'
 - 'IP-CIDR,138.124.106.0/24,no-resolve'
 - 'IP-CIDR,138.124.17.0/24,no-resolve'
@@ -22145,6 +22157,7 @@ payload:
 - 'IP-CIDR,157.167.236.51/32,no-resolve'
 - 'IP-CIDR,157.167.236.6/32,no-resolve'
 - 'IP-CIDR,157.18.0.0/16,no-resolve'
+- 'IP-CIDR,157.185.138.0/24,no-resolve'
 - 'IP-CIDR,157.185.172.0/24,no-resolve'
 - 'IP-CIDR,157.185.176.0/24,no-resolve'
 - 'IP-CIDR,157.185.179.0/24,no-resolve'
@@ -26976,6 +26989,8 @@ payload:
 - 'IP-CIDR,43.255.208.0/21,no-resolve'
 - 'IP-CIDR,43.255.224.0/21,no-resolve'
 - 'IP-CIDR,43.255.224.0/22,no-resolve'
+- 'IP-CIDR,43.255.229.0/24,no-resolve'
+- 'IP-CIDR,43.255.230.0/23,no-resolve'
 - 'IP-CIDR,43.255.232.0/22,no-resolve'
 - 'IP-CIDR,43.255.244.0/22,no-resolve'
 - 'IP-CIDR,43.255.48.0/22,no-resolve'

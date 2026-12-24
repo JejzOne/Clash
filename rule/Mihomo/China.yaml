@@ -1,13 +1,13 @@
 # NAME: China(国内网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 17:00:20
+# UPDATED: 2026-12-23 21:37:24
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6483
+# DOMAIN-SUFFIX: 6484
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 3819
+# IP-CIDR: 3829
 # IP-CIDR6: 4
 
 payload:
@@ -362,6 +362,7 @@ payload:
 - 'DOMAIN-SUFFIX,71acg.com'
 - 'DOMAIN-SUFFIX,71acg.net'
 - 'DOMAIN-SUFFIX,71edge.com'
+- 'DOMAIN-SUFFIX,71edge.net'
 - 'DOMAIN-SUFFIX,71shi.net'
 - 'DOMAIN-SUFFIX,7230.com'
 - 'DOMAIN-SUFFIX,72byte.com'
@@ -6969,6 +6970,7 @@ payload:
 - 'IP-CIDR,103.238.98.0/24,no-resolve'
 - 'IP-CIDR,103.239.152.0/22,no-resolve'
 - 'IP-CIDR,103.239.192.0/22,no-resolve'
+- 'IP-CIDR,103.239.204.0/23,no-resolve'
 - 'IP-CIDR,103.239.244.0/22,no-resolve'
 - 'IP-CIDR,103.239.68.0/22,no-resolve'
 - 'IP-CIDR,103.24.116.0/22,no-resolve'
@@ -8376,6 +8378,12 @@ payload:
 - 'IP-CIDR,132.237.134.0/24,no-resolve'
 - 'IP-CIDR,133.226.32.0/20,no-resolve'
 - 'IP-CIDR,134.175.0.0/16,no-resolve'
+- 'IP-CIDR,138.113.127.0/24,no-resolve'
+- 'IP-CIDR,138.113.30.0/24,no-resolve'
+- 'IP-CIDR,138.113.40.0/24,no-resolve'
+- 'IP-CIDR,138.113.59.0/24,no-resolve'
+- 'IP-CIDR,138.113.94.0/24,no-resolve'
+- 'IP-CIDR,138.113.96.0/22,no-resolve'
 - 'IP-CIDR,138.252.72.0/23,no-resolve'
 - 'IP-CIDR,139.129.0.0/16,no-resolve'
 - 'IP-CIDR,139.148.0.0/16,no-resolve'
@@ -8532,6 +8540,7 @@ payload:
 - 'IP-CIDR,157.148.0.0/16,no-resolve'
 - 'IP-CIDR,157.156.0.0/16,no-resolve'
 - 'IP-CIDR,157.18.0.0/16,no-resolve'
+- 'IP-CIDR,157.185.138.0/24,no-resolve'
 - 'IP-CIDR,157.255.0.0/16,no-resolve'
 - 'IP-CIDR,157.61.0.0/16,no-resolve'
 - 'IP-CIDR,158.140.255.0/24,no-resolve'
@@ -10016,6 +10025,8 @@ payload:
 - 'IP-CIDR,43.255.184.0/22,no-resolve'
 - 'IP-CIDR,43.255.200.0/22,no-resolve'
 - 'IP-CIDR,43.255.224.0/22,no-resolve'
+- 'IP-CIDR,43.255.229.0/24,no-resolve'
+- 'IP-CIDR,43.255.230.0/23,no-resolve'
 - 'IP-CIDR,43.255.68.0/22,no-resolve'
 - 'IP-CIDR,43.255.84.0/22,no-resolve'
 - 'IP-CIDR,43.255.96.0/22,no-resolve'
