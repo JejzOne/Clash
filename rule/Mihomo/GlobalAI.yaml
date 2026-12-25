@@ -1,10 +1,10 @@
 # NAME: GlobalAI(全球AI)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-23 21:59:48
+# UPDATED: 2026-12-25 04:17:36
 # BEHAVIOR: classical
-# DOMAIN: 295
-# DOMAIN-SUFFIX: 550
+# DOMAIN: 289
+# DOMAIN-SUFFIX: 551
 # DOMAIN-KEYWORD: 11
 # IP-CIDR: 3
 # IP-CIDR6: 2
@@ -27,6 +27,8 @@ payload:
 - 'DOMAIN,alkalicore-pa.clients6.google.com'
 - 'DOMAIN,alkalimakersuite-pa.clients.google.com'
 - 'DOMAIN,alkalimakersuite-pa.clients6.google.com'
+- 'DOMAIN,alkalimakersuiteapplets.pa.clients.google.com'
+- 'DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com'
 - 'DOMAIN,anthropic-com.ghost.io'
 - 'DOMAIN,anthropic.com.cdn.cloudflare.net'
 - 'DOMAIN,antigravity-pa.googleapis.com'
@@ -40,7 +42,6 @@ payload:
 - 'DOMAIN,api.inferera.com'
 - 'DOMAIN,api.modelarts-maas.com'
 - 'DOMAIN,api.msn.com'
-- 'DOMAIN,api.statsig.com'
 - 'DOMAIN,appsgenaiserver-pa.clients.google.com'
 - 'DOMAIN,appsgenaiserver-pa.clients6.google.com'
 - 'DOMAIN,appsgenaiserver-pa.googleapis.com'
@@ -76,7 +77,6 @@ payload:
 - 'DOMAIN,chatterfly.gtimg.com'
 - 'DOMAIN,chatterfly.tencent.com'
 - 'DOMAIN,clawhub.com'
-- 'DOMAIN,client-api.arkoselabs.com'
 - 'DOMAIN,client-telemetry.us-east-1.amazonaws.com'
 - 'DOMAIN,cloudaicompanion.googleapis.com'
 - 'DOMAIN,cn-hongkong.dashscope.aliyuncs.com'
@@ -138,7 +138,6 @@ payload:
 - 'DOMAIN,images.workoscdn.com'
 - 'DOMAIN,img-1336283408.cos.accelerate.myqcloud.com'
 - 'DOMAIN,integrate.api.nvidia.com'
-- 'DOMAIN,js.stripe.com'
 - 'DOMAIN,kieai.redpandaai.co'
 - 'DOMAIN,lf3-lv-buz.vlabstatic.com'
 - 'DOMAIN,liblibai-online.liblib.cloud'
@@ -161,10 +160,6 @@ payload:
 - 'DOMAIN,nos.netease.com'
 - 'DOMAIN,notebooklm-pa.googleapis.com'
 - 'DOMAIN,notebooklm.googleapis.com'
-- 'DOMAIN,o207216.ingest.sentry.io'
-- 'DOMAIN,o207216.ingest.us.sentry.io'
-- 'DOMAIN,o33249.ingest.sentry.io'
-- 'DOMAIN,o33249.ingest.us.sentry.io'
 - 'DOMAIN,odc.officeapps.live.com'
 - 'DOMAIN,openai-api.arkoselabs.com'
 - 'DOMAIN,openai.qualtrics.com'
@@ -201,7 +196,6 @@ payload:
 - 'DOMAIN,production-copilot-host-westus3.webpubsub.azure.com'
 - 'DOMAIN,production-copilot-host.webpubsub.azure.com'
 - 'DOMAIN,production-openaicom-storage.azureedge.net'
-- 'DOMAIN,prompt-to-audio.lovable.app'
 - 'DOMAIN,q-developer-integration.us-east-1.api.aws'
 - 'DOMAIN,qanything.ai'
 - 'DOMAIN,qanything.youdao.com'
@@ -313,6 +307,7 @@ payload:
 - 'DOMAIN-SUFFIX,ai-indeed.com'
 - 'DOMAIN-SUFFIX,ai.cloudflare.com'
 - 'DOMAIN-SUFFIX,ai.com'
+- 'DOMAIN-SUFFIX,ai.dev'
 - 'DOMAIN-SUFFIX,ai.google.dev'
 - 'DOMAIN-SUFFIX,ai.meta.com'
 - 'DOMAIN-SUFFIX,ai.studio'

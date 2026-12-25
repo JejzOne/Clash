@@ -1,9 +1,9 @@
 # NAME: GlobalAI(全球AI)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-23 21:59:42
-# HOST: 295
-# HOST-SUFFIX: 550
+# UPDATED: 2026-12-25 04:17:33
+# HOST: 289
+# HOST-SUFFIX: 551
 # HOST-KEYWORD: 11
 # IP-CIDR: 3
 # IP6-CIDR: 2
@@ -24,6 +24,8 @@ HOST,alkalicore-pa.clients.google.com,GlobalAI
 HOST,alkalicore-pa.clients6.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients6.google.com,GlobalAI
+HOST,alkalimakersuiteapplets.pa.clients.google.com,GlobalAI
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,GlobalAI
 HOST,anthropic-com.ghost.io,GlobalAI
 HOST,anthropic.com.cdn.cloudflare.net,GlobalAI
 HOST,antigravity-pa.googleapis.com,GlobalAI
@@ -37,7 +39,6 @@ HOST,api.hunyuan.cloud.tencent.com,GlobalAI
 HOST,api.inferera.com,GlobalAI
 HOST,api.modelarts-maas.com,GlobalAI
 HOST,api.msn.com,GlobalAI
-HOST,api.statsig.com,GlobalAI
 HOST,appsgenaiserver-pa.clients.google.com,GlobalAI
 HOST,appsgenaiserver-pa.clients6.google.com,GlobalAI
 HOST,appsgenaiserver-pa.googleapis.com,GlobalAI
@@ -73,7 +74,6 @@ HOST,challenges.cloudflare.com,GlobalAI
 HOST,chatterfly.gtimg.com,GlobalAI
 HOST,chatterfly.tencent.com,GlobalAI
 HOST,clawhub.com,GlobalAI
-HOST,client-api.arkoselabs.com,GlobalAI
 HOST,client-telemetry.us-east-1.amazonaws.com,GlobalAI
 HOST,cloudaicompanion.googleapis.com,GlobalAI
 HOST,cn-hongkong.dashscope.aliyuncs.com,GlobalAI
@@ -135,7 +135,6 @@ HOST,images.higgs.ai,GlobalAI
 HOST,images.workoscdn.com,GlobalAI
 HOST,img-1336283408.cos.accelerate.myqcloud.com,GlobalAI
 HOST,integrate.api.nvidia.com,GlobalAI
-HOST,js.stripe.com,GlobalAI
 HOST,kieai.redpandaai.co,GlobalAI
 HOST,lf3-lv-buz.vlabstatic.com,GlobalAI
 HOST,liblibai-online.liblib.cloud,GlobalAI
@@ -158,10 +157,6 @@ HOST,northamerica-northeast1-texttospeech.googleapis.com,GlobalAI
 HOST,nos.netease.com,GlobalAI
 HOST,notebooklm-pa.googleapis.com,GlobalAI
 HOST,notebooklm.googleapis.com,GlobalAI
-HOST,o207216.ingest.sentry.io,GlobalAI
-HOST,o207216.ingest.us.sentry.io,GlobalAI
-HOST,o33249.ingest.sentry.io,GlobalAI
-HOST,o33249.ingest.us.sentry.io,GlobalAI
 HOST,odc.officeapps.live.com,GlobalAI
 HOST,openai-api.arkoselabs.com,GlobalAI
 HOST,openai.qualtrics.com,GlobalAI
@@ -198,7 +193,6 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-westus3.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host.webpubsub.azure.com,GlobalAI
 HOST,production-openaicom-storage.azureedge.net,GlobalAI
-HOST,prompt-to-audio.lovable.app,GlobalAI
 HOST,q-developer-integration.us-east-1.api.aws,GlobalAI
 HOST,qanything.ai,GlobalAI
 HOST,qanything.youdao.com,GlobalAI
@@ -310,6 +304,7 @@ HOST-SUFFIX,agentclientprotocol.com,GlobalAI
 HOST-SUFFIX,ai-indeed.com,GlobalAI
 HOST-SUFFIX,ai.cloudflare.com,GlobalAI
 HOST-SUFFIX,ai.com,GlobalAI
+HOST-SUFFIX,ai.dev,GlobalAI
 HOST-SUFFIX,ai.google.dev,GlobalAI
 HOST-SUFFIX,ai.meta.com,GlobalAI
 HOST-SUFFIX,ai.studio,GlobalAI

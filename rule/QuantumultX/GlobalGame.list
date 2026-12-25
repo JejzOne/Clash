@@ -1,9 +1,9 @@
 # NAME: GlobalGame(全球游戏)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-11-28 18:20:42
-# HOST: 97
-# HOST-SUFFIX: 787
+# UPDATED: 2026-12-24 04:48:21
+# HOST: 98
+# HOST-SUFFIX: 808
 
 HOST,a.ppy.sh,GlobalGame
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,GlobalGame
@@ -49,6 +49,7 @@ HOST,osu.ppy.sh,GlobalGame
 HOST,prd-priconne-redive.akamaized.net,GlobalGame
 HOST,prodforza.blob.core.windows.net,GlobalGame
 HOST,pubg1.battleye.com,GlobalGame
+HOST,riotgamespatcher-a.akamaihd.net,GlobalGame
 HOST,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com,GlobalGame
 HOST,roblox-poc.global.ssl.fastly.net,GlobalGame
 HOST,robloxcorp.s.llnwi.net,GlobalGame
@@ -123,6 +124,7 @@ HOST-SUFFIX,anthemgame.com,GlobalGame
 HOST-SUFFIX,anthemthegame.com,GlobalGame
 HOST-SUFFIX,apexlegends.com,GlobalGame
 HOST-SUFFIX,api-priconne-redive.cygames.jp,GlobalGame
+HOST-SUFFIX,arcane.com,GlobalGame
 HOST-SUFFIX,arcraiders.com,GlobalGame
 HOST-SUFFIX,arma3.com,GlobalGame
 HOST-SUFFIX,armaplatform.com,GlobalGame
@@ -131,6 +133,7 @@ HOST-SUFFIX,artstationmedia.com,GlobalGame
 HOST-SUFFIX,artstorm.com,GlobalGame
 HOST-SUFFIX,awayoutgame.com,GlobalGame
 HOST-SUFFIX,ayudanintendo.com,GlobalGame
+HOST-SUFFIX,bandletale.com,GlobalGame
 HOST-SUFFIX,battle.net,GlobalGame
 HOST-SUFFIX,battlebreakers.com,GlobalGame
 HOST-SUFFIX,battlefield.com,GlobalGame
@@ -194,6 +197,7 @@ HOST-SUFFIX,clashroyaleapp.com,GlobalGame
 HOST-SUFFIX,client-update.queniuqe.com,GlobalGame
 HOST-SUFFIX,cncrivals.com,GlobalGame
 HOST-SUFFIX,commandandconquer.com,GlobalGame
+HOST-SUFFIX,competetft.com,GlobalGame
 HOST-SUFFIX,conquerwithcharacter.com,GlobalGame
 HOST-SUFFIX,convrgencegame.com,GlobalGame
 HOST-SUFFIX,crashbandicoot.com,GlobalGame
@@ -277,6 +281,7 @@ HOST-SUFFIX,electronicarts.com,GlobalGame
 HOST-SUFFIX,electronicarts.fr,GlobalGame
 HOST-SUFFIX,embark-studios.com,GlobalGame
 HOST-SUFFIX,embark.games,GlobalGame
+HOST-SUFFIX,emea-competitiveops.com,GlobalGame
 HOST-SUFFIX,enlisted.net,GlobalGame
 HOST-SUFFIX,epicgames.com,GlobalGame
 HOST-SUFFIX,epicgames.dev,GlobalGame
@@ -345,6 +350,7 @@ HOST-SUFFIX,hayday.com,GlobalGame
 HOST-SUFFIX,haydaygame.com,GlobalGame
 HOST-SUFFIX,heroesofdragonage.com,GlobalGame
 HOST-SUFFIX,heroesofthestorm.com,GlobalGame
+HOST-SUFFIX,hextechmayhem.com,GlobalGame
 HOST-SUFFIX,highmoonstudios.com,GlobalGame
 HOST-SUFFIX,historyofdota.com,GlobalGame
 HOST-SUFFIX,historyofdota.net,GlobalGame
@@ -562,6 +568,8 @@ HOST-SUFFIX,playhearthstone.com,GlobalGame
 HOST-SUFFIX,playnintendo.com,GlobalGame
 HOST-SUFFIX,playoverwatch.com,GlobalGame
 HOST-SUFFIX,playparagon.com,GlobalGame
+HOST-SUFFIX,playriftbound.com,GlobalGame
+HOST-SUFFIX,playruneterra.com,GlobalGame
 HOST-SUFFIX,playstation,GlobalGame
 HOST-SUFFIX,playstation.com,GlobalGame
 HOST-SUFFIX,playstation.net,GlobalGame
@@ -620,25 +628,33 @@ HOST-SUFFIX,rbxcdn.com,GlobalGame
 HOST-SUFFIX,rbxinfra.net,GlobalGame
 HOST-SUFFIX,rbxlabs.com,GlobalGame
 HOST-SUFFIX,rbxtrk.com,GlobalGame
+HOST-SUFFIX,rdatasrv.net,GlobalGame
 HOST-SUFFIX,reachthefinals.com,GlobalGame
 HOST-SUFFIX,realityscan.com,GlobalGame
 HOST-SUFFIX,renovacionxboxlive.com,GlobalGame
 HOST-SUFFIX,resella.jp,GlobalGame
 HOST-SUFFIX,resellablue.com,GlobalGame
+HOST-SUFFIX,rgmerch.io,GlobalGame
 HOST-SUFFIX,rgpub.io,GlobalGame
 HOST-SUFFIX,riot-games.com,GlobalGame
+HOST-SUFFIX,riot-store.co.kr,GlobalGame
 HOST-SUFFIX,riot.com,GlobalGame
 HOST-SUFFIX,riot.net,GlobalGame
+HOST-SUFFIX,riotcdn.com,GlobalGame
 HOST-SUFFIX,riotcdn.net,GlobalGame
+HOST-SUFFIX,riotesports.com,GlobalGame
+HOST-SUFFIX,riotesportsdata.com,GlobalGame
 HOST-SUFFIX,riotforgegames.com,GlobalGame
 HOST-SUFFIX,riotgames.co.kr,GlobalGame
 HOST-SUFFIX,riotgames.com,GlobalGame
 HOST-SUFFIX,riotgames.info,GlobalGame
+HOST-SUFFIX,riotgames.io,GlobalGame
 HOST-SUFFIX,riotgames.jp,GlobalGame
 HOST-SUFFIX,riotgames.net,GlobalGame
 HOST-SUFFIX,riotgames.tv,GlobalGame
 HOST-SUFFIX,riotpin.com,GlobalGame
 HOST-SUFFIX,riotpoints.com,GlobalGame
+HOST-SUFFIX,riotsports.com,GlobalGame
 HOST-SUFFIX,ro-blox.com,GlobalGame
 HOST-SUFFIX,roadblocks.com,GlobalGame
 HOST-SUFFIX,roblocks.com,GlobalGame
@@ -699,6 +715,7 @@ HOST-SUFFIX,snk-corp.co.jp,GlobalGame
 HOST-SUFFIX,snk-corp.info,GlobalGame
 HOST-SUFFIX,snkplaymore.info,GlobalGame
 HOST-SUFFIX,solidstate.com,GlobalGame
+HOST-SUFFIX,songofnunu.com,GlobalGame
 HOST-SUFFIX,sonyentertainmentnetwork.com,GlobalGame
 HOST-SUFFIX,spearhead.kr,GlobalGame
 HOST-SUFFIX,speedhunters.com,GlobalGame
@@ -776,10 +793,13 @@ HOST-SUFFIX,swtor.com,GlobalGame
 HOST-SUFFIX,swtor.net,GlobalGame
 HOST-SUFFIX,take2games.com,GlobalGame
 HOST-SUFFIX,tarkov.com,GlobalGame
+HOST-SUFFIX,teamfighttactics.com,GlobalGame
 HOST-SUFFIX,teamneedforspeed.com,GlobalGame
 HOST-SUFFIX,tellmewhygame.com,GlobalGame
+HOST-SUFFIX,tellstones.com,GlobalGame
 HOST-SUFFIX,thedreadwolfrises.com,GlobalGame
 HOST-SUFFIX,thelegendarystarfy.com,GlobalGame
+HOST-SUFFIX,themageseeker.com,GlobalGame
 HOST-SUFFIX,thesims.com,GlobalGame
 HOST-SUFFIX,thesims3.com,GlobalGame
 HOST-SUFFIX,thesims4.com,GlobalGame
@@ -811,6 +831,7 @@ HOST-SUFFIX,unrealtournament.com,GlobalGame
 HOST-SUFFIX,uo.com,GlobalGame
 HOST-SUFFIX,uoherald.com,GlobalGame
 HOST-SUFFIX,uplay.com,GlobalGame
+HOST-SUFFIX,valorantesports.com,GlobalGame
 HOST-SUFFIX,valve.net,GlobalGame
 HOST-SUFFIX,valvesoftware.com,GlobalGame
 HOST-SUFFIX,vigorgame.com,GlobalGame
@@ -837,6 +858,7 @@ HOST-SUFFIX,wiisports.com,GlobalGame
 HOST-SUFFIX,wiisportsresort.com,GlobalGame
 HOST-SUFFIX,wiiugamepad.com,GlobalGame
 HOST-SUFFIX,wiivc.net,GlobalGame
+HOST-SUFFIX,wildriftesports.com,GlobalGame
 HOST-SUFFIX,wmsjsteam.com,GlobalGame
 HOST-SUFFIX,worldflipper.akamaized.net,GlobalGame
 HOST-SUFFIX,worldflipper.jp,GlobalGame
