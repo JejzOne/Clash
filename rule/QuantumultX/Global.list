@@ -1,9 +1,9 @@
 # NAME: Global(全球网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 17:18:46
-# HOST: 1857
-# HOST-SUFFIX: 20304
+# UPDATED: 2026-12-25 15:12:08
+# HOST: 1858
+# HOST-SUFFIX: 20309
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 41
 # USER-AGENT: 2
@@ -351,6 +351,7 @@ HOST,cdn.clever-cloud.com,Global
 HOST,cdn.cliqz.com,Global
 HOST,cdn.cloudcraft.co,Global
 HOST,cdn.cmcmarkets.com,Global
+HOST,cdn.cnstrc.com,Global
 HOST,cdn.cnx-software.com,Global
 HOST,cdn.codeblackbelt.com,Global
 HOST,cdn.concert.io,Global
@@ -4720,6 +4721,7 @@ HOST-SUFFIX,binance.org,Global
 HOST-SUFFIX,binance.vision,Global
 HOST-SUFFIX,binanceapi.com,Global
 HOST-SUFFIX,binancecnt.com,Global
+HOST-SUFFIX,binancefuture.com,Global
 HOST-SUFFIX,binanceru.net,Global
 HOST-SUFFIX,binancezh.biz,Global
 HOST-SUFFIX,binancezh.cc,Global
@@ -7047,6 +7049,7 @@ HOST-SUFFIX,delltechcenter.com,Global
 HOST-SUFFIX,delltechnologies.com,Global
 HOST-SUFFIX,delltechnologiescapital.com,Global
 HOST-SUFFIX,delltechnologiesworld.com,Global
+HOST-SUFFIX,delta-dubbing.online,Global
 HOST-SUFFIX,delvenetworks.com,Global
 HOST-SUFFIX,demandware.com,Global
 HOST-SUFFIX,democracy.earth,Global
@@ -16852,6 +16855,7 @@ HOST-SUFFIX,redditmedia.com,Global
 HOST-SUFFIX,redditspace.com,Global
 HOST-SUFFIX,redditstatic.com,Global
 HOST-SUFFIX,redditstatus.com,Global
+HOST-SUFFIX,reddituploads.com,Global
 HOST-SUFFIX,redfaptube.com,Global
 HOST-SUFFIX,redgifs.com,Global
 HOST-SUFFIX,redhat.com,Global
@@ -20061,6 +20065,7 @@ HOST-SUFFIX,venmo.org,Global
 HOST-SUFFIX,venturebeat.com,Global
 HOST-SUFFIX,ventureswell.com,Global
 HOST-SUFFIX,veoh.com,Global
+HOST-SUFFIX,vercel-analytics.com,Global
 HOST-SUFFIX,vercel-dns.com,Global
 HOST-SUFFIX,vercel-insights.com,Global
 HOST-SUFFIX,vercel-status.com,Global
@@ -20070,6 +20075,7 @@ HOST-SUFFIX,vercel.blog,Global
 HOST-SUFFIX,vercel.com,Global
 HOST-SUFFIX,vercel.dev,Global
 HOST-SUFFIX,vercel.events,Global
+HOST-SUFFIX,vercel.link,Global
 HOST-SUFFIX,vercel.live,Global
 HOST-SUFFIX,vercel.pub,Global
 HOST-SUFFIX,vercel.store,Global

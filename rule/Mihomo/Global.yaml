@@ -1,10 +1,10 @@
 # NAME: Global(全球网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 17:18:57
+# UPDATED: 2026-12-25 15:12:20
 # BEHAVIOR: classical
-# DOMAIN: 1857
-# DOMAIN-SUFFIX: 20304
+# DOMAIN: 1858
+# DOMAIN-SUFFIX: 20309
 # DOMAIN-KEYWORD: 41
 # DOMAIN-WILDCARD: 61
 # PROCESS-NAME: 8
@@ -353,6 +353,7 @@ payload:
 - 'DOMAIN,cdn.cliqz.com'
 - 'DOMAIN,cdn.cloudcraft.co'
 - 'DOMAIN,cdn.cmcmarkets.com'
+- 'DOMAIN,cdn.cnstrc.com'
 - 'DOMAIN,cdn.cnx-software.com'
 - 'DOMAIN,cdn.codeblackbelt.com'
 - 'DOMAIN,cdn.concert.io'
@@ -4722,6 +4723,7 @@ payload:
 - 'DOMAIN-SUFFIX,binance.vision'
 - 'DOMAIN-SUFFIX,binanceapi.com'
 - 'DOMAIN-SUFFIX,binancecnt.com'
+- 'DOMAIN-SUFFIX,binancefuture.com'
 - 'DOMAIN-SUFFIX,binanceru.net'
 - 'DOMAIN-SUFFIX,binancezh.biz'
 - 'DOMAIN-SUFFIX,binancezh.cc'
@@ -7049,6 +7051,7 @@ payload:
 - 'DOMAIN-SUFFIX,delltechnologies.com'
 - 'DOMAIN-SUFFIX,delltechnologiescapital.com'
 - 'DOMAIN-SUFFIX,delltechnologiesworld.com'
+- 'DOMAIN-SUFFIX,delta-dubbing.online'
 - 'DOMAIN-SUFFIX,delvenetworks.com'
 - 'DOMAIN-SUFFIX,demandware.com'
 - 'DOMAIN-SUFFIX,democracy.earth'
@@ -16854,6 +16857,7 @@ payload:
 - 'DOMAIN-SUFFIX,redditspace.com'
 - 'DOMAIN-SUFFIX,redditstatic.com'
 - 'DOMAIN-SUFFIX,redditstatus.com'
+- 'DOMAIN-SUFFIX,reddituploads.com'
 - 'DOMAIN-SUFFIX,redfaptube.com'
 - 'DOMAIN-SUFFIX,redgifs.com'
 - 'DOMAIN-SUFFIX,redhat.com'
@@ -20063,6 +20067,7 @@ payload:
 - 'DOMAIN-SUFFIX,venturebeat.com'
 - 'DOMAIN-SUFFIX,ventureswell.com'
 - 'DOMAIN-SUFFIX,veoh.com'
+- 'DOMAIN-SUFFIX,vercel-analytics.com'
 - 'DOMAIN-SUFFIX,vercel-dns.com'
 - 'DOMAIN-SUFFIX,vercel-insights.com'
 - 'DOMAIN-SUFFIX,vercel-status.com'
@@ -20072,6 +20077,7 @@ payload:
 - 'DOMAIN-SUFFIX,vercel.com'
 - 'DOMAIN-SUFFIX,vercel.dev'
 - 'DOMAIN-SUFFIX,vercel.events'
+- 'DOMAIN-SUFFIX,vercel.link'
 - 'DOMAIN-SUFFIX,vercel.live'
 - 'DOMAIN-SUFFIX,vercel.pub'
 - 'DOMAIN-SUFFIX,vercel.store'

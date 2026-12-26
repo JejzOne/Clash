@@ -1,13 +1,13 @@
 # NAME: China(国内网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-25 01:53:33
+# UPDATED: 2026-12-26 00:50:40
 # HOST: 20
-# HOST-SUFFIX: 6484
+# HOST-SUFFIX: 6486
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 30
-# IP-CIDR: 3824
+# IP-CIDR: 3821
 # IP6-CIDR: 4
 
 HOST,api.blipsandchitz.me,China
@@ -2406,6 +2406,7 @@ HOST-SUFFIX,geekpark.net,China
 HOST-SUFFIX,geektool.top,China
 HOST-SUFFIX,geely.com,China
 HOST-SUFFIX,geetest.com,China
+HOST-SUFFIX,geevisit.com,China
 HOST-SUFFIX,gei6.com,China
 HOST-SUFFIX,geilicdn.com,China
 HOST-SUFFIX,gelaiyun.net,China
@@ -2495,6 +2496,7 @@ HOST-SUFFIX,growingio.com,China
 HOST-SUFFIX,grzq.com,China
 HOST-SUFFIX,gsadds.com,China
 HOST-SUFFIX,gseen.com,China
+HOST-SUFFIX,gsensebot.com,China
 HOST-SUFFIX,gslbdns.com,China
 HOST-SUFFIX,gslbdns.net,China
 HOST-SUFFIX,gszq.com,China
@@ -8723,11 +8725,7 @@ IP-CIDR,182.48.112.0/21,China
 IP-CIDR,182.48.96.0/20,China
 IP-CIDR,182.50.112.0/20,China
 IP-CIDR,182.50.8.0/21,China
-IP-CIDR,182.51.114.0/23,China
-IP-CIDR,182.51.116.0/23,China
-IP-CIDR,182.51.118.0/24,China
-IP-CIDR,182.51.122.0/23,China
-IP-CIDR,182.51.124.0/24,China
+IP-CIDR,182.51.0.0/16,China
 IP-CIDR,182.54.0.0/17,China
 IP-CIDR,182.61.0.0/18,China
 IP-CIDR,182.61.128.0/19,China
@@ -10143,6 +10141,7 @@ IP-CIDR,47.96.0.0/12,China
 IP-CIDR,49.112.0.0/13,China
 IP-CIDR,49.120.0.0/14,China
 IP-CIDR,49.140.0.0/15,China
+IP-CIDR,49.155.0.0/16,China
 IP-CIDR,49.208.0.0/14,China
 IP-CIDR,49.221.128.0/19,China
 IP-CIDR,49.221.26.0/23,China
