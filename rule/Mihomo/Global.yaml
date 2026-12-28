@@ -1,10 +1,10 @@
 # NAME: Global(全球网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-25 15:12:20
+# UPDATED: 2026-12-27 23:04:59
 # BEHAVIOR: classical
-# DOMAIN: 1858
-# DOMAIN-SUFFIX: 20309
+# DOMAIN: 1862
+# DOMAIN-SUFFIX: 20325
 # DOMAIN-KEYWORD: 41
 # DOMAIN-WILDCARD: 61
 # PROCESS-NAME: 8
@@ -450,6 +450,7 @@ payload:
 - 'DOMAIN,cdn.jetboost.io'
 - 'DOMAIN,cdn.jetphotos.com'
 - 'DOMAIN,cdn.jitbit.com'
+- 'DOMAIN,cdn.jjdsn.site'
 - 'DOMAIN,cdn.joincommunity.xyz'
 - 'DOMAIN,cdn.joinhoney.com'
 - 'DOMAIN,cdn.jolipage.co'
@@ -1049,6 +1050,7 @@ payload:
 - 'DOMAIN,img.fastcybers.com'
 - 'DOMAIN,img.foresightnews.pro'
 - 'DOMAIN,img.fzf404.art'
+- 'DOMAIN,img.gurenla.com'
 - 'DOMAIN,img.hellofresh.com'
 - 'DOMAIN,img.helpnetsecurity.com'
 - 'DOMAIN,img.ifunny.co'
@@ -1208,6 +1210,7 @@ payload:
 - 'DOMAIN,media.graphassets.com'
 - 'DOMAIN,media.hachyderm.io'
 - 'DOMAIN,media.invisioncic.com'
+- 'DOMAIN,media.jewelfeed.com'
 - 'DOMAIN,media.karousell.com'
 - 'DOMAIN,media.kit.com'
 - 'DOMAIN,media.letsdeel.com'
@@ -1865,6 +1868,7 @@ payload:
 - 'DOMAIN,www.pngmart.com'
 - 'DOMAIN,www.tbstat.com'
 - 'DOMAIN,www.typescriptlang.org'
+- 'DOMAIN,wwwfile.realtek.com'
 - 'DOMAIN,y.yarn.co'
 - 'DOMAIN,yangzhi.app'
 - 'DOMAIN,zod.dev'
@@ -3148,6 +3152,7 @@ payload:
 - 'DOMAIN-SUFFIX,ankiweb.net'
 - 'DOMAIN-SUFFIX,annamilk.com'
 - 'DOMAIN-SUFFIX,annas-archive.org'
+- 'DOMAIN-SUFFIX,anntw.com'
 - 'DOMAIN-SUFFIX,annualpelvicexam.com'
 - 'DOMAIN-SUFFIX,annualreviews.org'
 - 'DOMAIN-SUFFIX,anobii.com'
@@ -3566,6 +3571,7 @@ payload:
 - 'DOMAIN-SUFFIX,asianxxxvideos.cc'
 - 'DOMAIN-SUFFIX,asiaone.com'
 - 'DOMAIN-SUFFIX,asiasociety.org'
+- 'DOMAIN-SUFFIX,asiatimes.com'
 - 'DOMAIN-SUFFIX,asjmapihost.cc'
 - 'DOMAIN-SUFFIX,ask.com'
 - 'DOMAIN-SUFFIX,asknudes.com'
@@ -4614,6 +4620,7 @@ payload:
 - 'DOMAIN-SUFFIX,bftuvip.com'
 - 'DOMAIN-SUFFIX,bfzypic.com'
 - 'DOMAIN-SUFFIX,bg'
+- 'DOMAIN-SUFFIX,bgbstatic.com'
 - 'DOMAIN-SUFFIX,bgicdn.com'
 - 'DOMAIN-SUFFIX,bgm.tv'
 - 'DOMAIN-SUFFIX,bgme.me'
@@ -6055,6 +6062,7 @@ payload:
 - 'DOMAIN-SUFFIX,chess.com'
 - 'DOMAIN-SUFFIX,chesscomfiles.com'
 - 'DOMAIN-SUFFIX,chhongbi.org'
+- 'DOMAIN-SUFFIX,chiangraitimes.com'
 - 'DOMAIN-SUFFIX,chianxv.buzz'
 - 'DOMAIN-SUFFIX,chicagolandbmw.com'
 - 'DOMAIN-SUFFIX,chicksonblackdicks.com'
@@ -7979,6 +7987,7 @@ payload:
 - 'DOMAIN-SUFFIX,elevenlabs.com'
 - 'DOMAIN-SUFFIX,elevenlabs.io'
 - 'DOMAIN-SUFFIX,elevenlabsusercontent.com'
+- 'DOMAIN-SUFFIX,elfsightcdn.com'
 - 'DOMAIN-SUFFIX,elgaronline.com'
 - 'DOMAIN-SUFFIX,elgoog.im'
 - 'DOMAIN-SUFFIX,elifesciences.org'
@@ -10085,6 +10094,7 @@ payload:
 - 'DOMAIN-SUFFIX,guifw.xyz'
 - 'DOMAIN-SUFFIX,guishan.org'
 - 'DOMAIN-SUFFIX,gumroad.com'
+- 'DOMAIN-SUFFIX,gunosy.com'
 - 'DOMAIN-SUFFIX,gunsamerica.com'
 - 'DOMAIN-SUFFIX,guo.media'
 - 'DOMAIN-SUFFIX,guochantube.com'
@@ -11064,6 +11074,7 @@ payload:
 - 'DOMAIN-SUFFIX,i-book.net'
 - 'DOMAIN-SUFFIX,i-cable.com'
 - 'DOMAIN-SUFFIX,i-cablecomm.com'
+- 'DOMAIN-SUFFIX,i-meihua.com'
 - 'DOMAIN-SUFFIX,i-o-u.info'
 - 'DOMAIN-SUFFIX,i-scmp.com'
 - 'DOMAIN-SUFFIX,i.optimole.com'
@@ -11980,6 +11991,7 @@ payload:
 - 'DOMAIN-SUFFIX,iyouport.com'
 - 'DOMAIN-SUFFIX,iyouport.org'
 - 'DOMAIN-SUFFIX,izmirautodeskegitimleri.com'
+- 'DOMAIN-SUFFIX,j-cast.com'
 - 'DOMAIN-SUFFIX,j.mp'
 - 'DOMAIN-SUFFIX,j2objc.org'
 - 'DOMAIN-SUFFIX,jabcomix.com'
@@ -14832,6 +14844,7 @@ payload:
 - 'DOMAIN-SUFFIX,newpppp.com'
 - 'DOMAIN-SUFFIX,newrelic.com'
 - 'DOMAIN-SUFFIX,newrepublic.com'
+- 'DOMAIN-SUFFIX,news.livedoor.com'
 - 'DOMAIN-SUFFIX,news18.com'
 - 'DOMAIN-SUFFIX,news24.com'
 - 'DOMAIN-SUFFIX,newsamerica.com'
@@ -14848,6 +14861,7 @@ payload:
 - 'DOMAIN-SUFFIX,newsmax.com'
 - 'DOMAIN-SUFFIX,newsmaxtv.com'
 - 'DOMAIN-SUFFIX,newsnowfox.com'
+- 'DOMAIN-SUFFIX,newspicks.com'
 - 'DOMAIN-SUFFIX,newssyndication.com'
 - 'DOMAIN-SUFFIX,newstamago.com'
 - 'DOMAIN-SUFFIX,newstapa.org'
@@ -14931,6 +14945,7 @@ payload:
 - 'DOMAIN-SUFFIX,nico.ms'
 - 'DOMAIN-SUFFIX,nicolepeters.com'
 - 'DOMAIN-SUFFIX,niconico.com'
+- 'DOMAIN-SUFFIX,nifty.com'
 - 'DOMAIN-SUFFIX,night.livedoor.biz'
 - 'DOMAIN-SUFFIX,nights.fun'
 - 'DOMAIN-SUFFIX,nightswatch.top'
@@ -17985,6 +18000,7 @@ payload:
 - 'DOMAIN-SUFFIX,slinginternational.com'
 - 'DOMAIN-SUFFIX,slobodnaevropa.mk'
 - 'DOMAIN-SUFFIX,slotbitches.com'
+- 'DOMAIN-SUFFIX,slownews.com'
 - 'DOMAIN-SUFFIX,slutload.com'
 - 'DOMAIN-SUFFIX,slutmoonbeam.com'
 - 'DOMAIN-SUFFIX,sluts.xyz'
@@ -18009,6 +18025,7 @@ payload:
 - 'DOMAIN-SUFFIX,smartfea.com'
 - 'DOMAIN-SUFFIX,smartmailcloud.com'
 - 'DOMAIN-SUFFIX,smartnastran.com'
+- 'DOMAIN-SUFFIX,smartnews.com'
 - 'DOMAIN-SUFFIX,smartone.com'
 - 'DOMAIN-SUFFIX,smartoneholdings.com'
 - 'DOMAIN-SUFFIX,smartonerobotics.com'
@@ -18943,9 +18960,12 @@ payload:
 - 'DOMAIN-SUFFIX,thai69.com'
 - 'DOMAIN-SUFFIX,thaichix.com'
 - 'DOMAIN-SUFFIX,thaicuties.com'
+- 'DOMAIN-SUFFIX,thaiexaminer.com'
 - 'DOMAIN-SUFFIX,thaigirls.net'
 - 'DOMAIN-SUFFIX,thaigirls100.net'
 - 'DOMAIN-SUFFIX,thaiheadlines.com'
+- 'DOMAIN-SUFFIX,thaipbsworld.com'
+- 'DOMAIN-SUFFIX,thaipublica.org'
 - 'DOMAIN-SUFFIX,thanksloyalty.com'
 - 'DOMAIN-SUFFIX,thawte.com'
 - 'DOMAIN-SUFFIX,thdh.cc'

@@ -1,13 +1,13 @@
 # NAME: ChinaMax(国内网站/IP合集)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-26 05:43:59
+# UPDATED: 2026-12-26 14:34:05
 # BEHAVIOR: classical
 # DOMAIN: 190
 # DOMAIN-SUFFIX: 15225
 # DOMAIN-KEYWORD: 13
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 12512
+# IP-CIDR: 12510
 # IP-CIDR6: 5001
 # IP-ASN: 5076
 # PROCESS-NAME: 9
@@ -19641,7 +19641,6 @@ payload:
 - 'IP-CIDR,113.48.224.0/20,no-resolve'
 - 'IP-CIDR,113.48.48.0/20,no-resolve'
 - 'IP-CIDR,113.49.0.0/19,no-resolve'
-- 'IP-CIDR,113.49.0.0/20,no-resolve'
 - 'IP-CIDR,113.50.0.0/20,no-resolve'
 - 'IP-CIDR,113.50.32.0/24,no-resolve'
 - 'IP-CIDR,113.50.48.0/20,no-resolve'
@@ -21701,7 +21700,6 @@ payload:
 - 'IP-CIDR,139.198.122.0/23,no-resolve'
 - 'IP-CIDR,139.198.124.0/22,no-resolve'
 - 'IP-CIDR,139.198.128.0/17,no-resolve'
-- 'IP-CIDR,139.198.255.0/24,no-resolve'
 - 'IP-CIDR,139.198.66.0/23,no-resolve'
 - 'IP-CIDR,139.198.68.0/22,no-resolve'
 - 'IP-CIDR,139.198.72.0/21,no-resolve'
