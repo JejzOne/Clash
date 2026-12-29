@@ -1,13 +1,13 @@
 # NAME: ChinaMax(国内网站/IP合集)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-26 14:34:05
+# UPDATED: 2026-12-29 09:26:18
 # BEHAVIOR: classical
-# DOMAIN: 190
-# DOMAIN-SUFFIX: 15225
+# DOMAIN: 193
+# DOMAIN-SUFFIX: 15235
 # DOMAIN-KEYWORD: 13
 # DOMAIN-WILDCARD: 2
-# IP-CIDR: 12510
+# IP-CIDR: 12511
 # IP-CIDR6: 5001
 # IP-ASN: 5076
 # PROCESS-NAME: 9
@@ -81,6 +81,8 @@ payload:
 - 'DOMAIN,app.viayoo.com'
 - 'DOMAIN,assets1.xboxlive.cn'
 - 'DOMAIN,assets2.xboxlive.cn'
+- 'DOMAIN,autopatchcn.bhsr.com'
+- 'DOMAIN,autopatchcn.juequling.com'
 - 'DOMAIN,b23.tv'
 - 'DOMAIN,bytedance.map.fastly.net'
 - 'DOMAIN,cdnstatic.tencentcs.com'
@@ -130,6 +132,7 @@ payload:
 - 'DOMAIN,log5-applog.fqnovel.com'
 - 'DOMAIN,lv.queniujq.cn'
 - 'DOMAIN,media.cdn.queniuqe.com'
+- 'DOMAIN,mirrors.huaweicloud.com'
 - 'DOMAIN,moocs.unipus.cn'
 - 'DOMAIN,netease.ugcvideoss.ourdvs.com'
 - 'DOMAIN,ntp.aliyun.com'
@@ -1769,6 +1772,7 @@ payload:
 - 'DOMAIN-SUFFIX,appgrub.com'
 - 'DOMAIN-SUFFIX,appinn.com'
 - 'DOMAIN-SUFFIX,appjiagu.com'
+- 'DOMAIN-SUFFIX,appldnld.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,apple.www.letv.com'
 - 'DOMAIN-SUFFIX,applinzi.com'
 - 'DOMAIN-SUFFIX,applogcdn.com'
@@ -2990,6 +2994,7 @@ payload:
 - 'DOMAIN-SUFFIX,cdnv4-go.cn'
 - 'DOMAIN-SUFFIX,cdrcb.com'
 - 'DOMAIN-SUFFIX,cdrcbank.com'
+- 'DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com'
 - 'DOMAIN-SUFFIX,cdut.top'
 - 'DOMAIN-SUFFIX,ce.cn'
 - 'DOMAIN-SUFFIX,ceair.com'
@@ -4558,6 +4563,9 @@ payload:
 - 'DOMAIN-SUFFIX,downcc.com'
 - 'DOMAIN-SUFFIX,download-cdn.jetbrains.com.cn'
 - 'DOMAIN-SUFFIX,download.jetbrains.com.cn'
+- 'DOMAIN-SUFFIX,download.parallels.cn'
+- 'DOMAIN-SUFFIX,download.prss.microsoft.com'
+- 'DOMAIN-SUFFIX,downloads.prss.microsoft.com'
 - 'DOMAIN-SUFFIX,downxia.com'
 - 'DOMAIN-SUFFIX,downyi.com'
 - 'DOMAIN-SUFFIX,doxygen.io'
@@ -6912,6 +6920,7 @@ payload:
 - 'DOMAIN-SUFFIX,iopiopl.com'
 - 'DOMAIN-SUFFIX,ioppo.com.cn'
 - 'DOMAIN-SUFFIX,ioppo.net'
+- 'DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,iot-tencent.com'
 - 'DOMAIN-SUFFIX,iotaskyt.com'
 - 'DOMAIN-SUFFIX,iotaskyty.com'
@@ -9216,6 +9225,7 @@ payload:
 - 'DOMAIN-SUFFIX,newupbank.com'
 - 'DOMAIN-SUFFIX,newvr.com'
 - 'DOMAIN-SUFFIX,newyx.net'
+- 'DOMAIN-SUFFIX,nexitech.cn'
 - 'DOMAIN-SUFFIX,next-bei.com'
 - 'DOMAIN-SUFFIX,next-playground.com'
 - 'DOMAIN-SUFFIX,nextplayground.cn'
@@ -9381,6 +9391,7 @@ payload:
 - 'DOMAIN-SUFFIX,office.com'
 - 'DOMAIN-SUFFIX,office.net'
 - 'DOMAIN-SUFFIX,office365.com'
+- 'DOMAIN-SUFFIX,officecdnmac.microsoft.com'
 - 'DOMAIN-SUFFIX,officese.com'
 - 'DOMAIN-SUFFIX,officewebapps.cn'
 - 'DOMAIN-SUFFIX,ofweek.com'
@@ -9554,6 +9565,7 @@ payload:
 - 'DOMAIN-SUFFIX,oss-cn-wulanchabu.aliyuncs.com'
 - 'DOMAIN-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com'
 - 'DOMAIN-SUFFIX,oss-enet.aliyuncs.com'
+- 'DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,otcaumiu.com'
 - 'DOMAIN-SUFFIX,otqyzk7mx2t8.com'
 - 'DOMAIN-SUFFIX,ottcn.com'
@@ -11414,6 +11426,7 @@ payload:
 - 'DOMAIN-SUFFIX,svqsokp.com'
 - 'DOMAIN-SUFFIX,swan366.com'
 - 'DOMAIN-SUFFIX,swaqds.com'
+- 'DOMAIN-SUFFIX,swcdn.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,swd7.cn'
 - 'DOMAIN-SUFFIX,sweetystory.com'
 - 'DOMAIN-SUFFIX,swhysc.com'
@@ -25277,6 +25290,7 @@ payload:
 - 'IP-CIDR,211.90.192.0/20,no-resolve'
 - 'IP-CIDR,211.90.216.0/21,no-resolve'
 - 'IP-CIDR,211.90.224.0/19,no-resolve'
+- 'IP-CIDR,211.91.0.0/17,no-resolve'
 - 'IP-CIDR,211.91.0.0/18,no-resolve'
 - 'IP-CIDR,211.91.120.0/21,no-resolve'
 - 'IP-CIDR,211.91.128.0/18,no-resolve'

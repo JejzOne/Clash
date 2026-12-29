@@ -1,13 +1,13 @@
 # NAME: ChinaMax(国内网站/IP合集)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-26 14:33:38
-# HOST: 190
-# HOST-SUFFIX: 15225
+# UPDATED: 2026-12-29 09:25:38
+# HOST: 193
+# HOST-SUFFIX: 15235
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 13
 # USER-AGENT: 57
-# IP-CIDR: 12510
+# IP-CIDR: 12511
 # IP6-CIDR: 5001
 # IP-ASN: 5076
 
@@ -79,6 +79,8 @@ HOST,app.moegirl.org.cn,ChinaMax
 HOST,app.viayoo.com,ChinaMax
 HOST,assets1.xboxlive.cn,ChinaMax
 HOST,assets2.xboxlive.cn,ChinaMax
+HOST,autopatchcn.bhsr.com,ChinaMax
+HOST,autopatchcn.juequling.com,ChinaMax
 HOST,b23.tv,ChinaMax
 HOST,bytedance.map.fastly.net,ChinaMax
 HOST,cdnstatic.tencentcs.com,ChinaMax
@@ -128,6 +130,7 @@ HOST,log5-applog-hl.fqnovel.com,ChinaMax
 HOST,log5-applog.fqnovel.com,ChinaMax
 HOST,lv.queniujq.cn,ChinaMax
 HOST,media.cdn.queniuqe.com,ChinaMax
+HOST,mirrors.huaweicloud.com,ChinaMax
 HOST,moocs.unipus.cn,ChinaMax
 HOST,netease.ugcvideoss.ourdvs.com,ChinaMax
 HOST,ntp.aliyun.com,ChinaMax
@@ -1767,6 +1770,7 @@ HOST-SUFFIX,appeeres.com,ChinaMax
 HOST-SUFFIX,appgrub.com,ChinaMax
 HOST-SUFFIX,appinn.com,ChinaMax
 HOST-SUFFIX,appjiagu.com,ChinaMax
+HOST-SUFFIX,appldnld.g.aaplimg.com,ChinaMax
 HOST-SUFFIX,apple.www.letv.com,ChinaMax
 HOST-SUFFIX,applinzi.com,ChinaMax
 HOST-SUFFIX,applogcdn.com,ChinaMax
@@ -2988,6 +2992,7 @@ HOST-SUFFIX,cdnv3.cn,ChinaMax
 HOST-SUFFIX,cdnv4-go.cn,ChinaMax
 HOST-SUFFIX,cdrcb.com,ChinaMax
 HOST-SUFFIX,cdrcbank.com,ChinaMax
+HOST-SUFFIX,cds-cdn.v.aaplimg.com,ChinaMax
 HOST-SUFFIX,cdut.top,ChinaMax
 HOST-SUFFIX,ce.cn,ChinaMax
 HOST-SUFFIX,ceair.com,ChinaMax
@@ -4556,6 +4561,9 @@ HOST-SUFFIX,douyutv.com,ChinaMax
 HOST-SUFFIX,downcc.com,ChinaMax
 HOST-SUFFIX,download-cdn.jetbrains.com.cn,ChinaMax
 HOST-SUFFIX,download.jetbrains.com.cn,ChinaMax
+HOST-SUFFIX,download.parallels.cn,ChinaMax
+HOST-SUFFIX,download.prss.microsoft.com,ChinaMax
+HOST-SUFFIX,downloads.prss.microsoft.com,ChinaMax
 HOST-SUFFIX,downxia.com,ChinaMax
 HOST-SUFFIX,downyi.com,ChinaMax
 HOST-SUFFIX,doxygen.io,ChinaMax
@@ -6910,6 +6918,7 @@ HOST-SUFFIX,ionecloud.cn,ChinaMax
 HOST-SUFFIX,iopiopl.com,ChinaMax
 HOST-SUFFIX,ioppo.com.cn,ChinaMax
 HOST-SUFFIX,ioppo.net,ChinaMax
+HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,ChinaMax
 HOST-SUFFIX,iot-tencent.com,ChinaMax
 HOST-SUFFIX,iotaskyt.com,ChinaMax
 HOST-SUFFIX,iotaskyty.com,ChinaMax
@@ -9214,6 +9223,7 @@ HOST-SUFFIX,newstjk.com,ChinaMax
 HOST-SUFFIX,newupbank.com,ChinaMax
 HOST-SUFFIX,newvr.com,ChinaMax
 HOST-SUFFIX,newyx.net,ChinaMax
+HOST-SUFFIX,nexitech.cn,ChinaMax
 HOST-SUFFIX,next-bei.com,ChinaMax
 HOST-SUFFIX,next-playground.com,ChinaMax
 HOST-SUFFIX,nextplayground.cn,ChinaMax
@@ -9379,6 +9389,7 @@ HOST-SUFFIX,offcn.com,ChinaMax
 HOST-SUFFIX,office.com,ChinaMax
 HOST-SUFFIX,office.net,ChinaMax
 HOST-SUFFIX,office365.com,ChinaMax
+HOST-SUFFIX,officecdnmac.microsoft.com,ChinaMax
 HOST-SUFFIX,officese.com,ChinaMax
 HOST-SUFFIX,officewebapps.cn,ChinaMax
 HOST-SUFFIX,ofweek.com,ChinaMax
@@ -9552,6 +9563,7 @@ HOST-SUFFIX,oss-cn-shenzhen.aliyuncs.com,ChinaMax
 HOST-SUFFIX,oss-cn-wulanchabu.aliyuncs.com,ChinaMax
 HOST-SUFFIX,oss-cn-zhangjiakou.aliyuncs.com,ChinaMax
 HOST-SUFFIX,oss-enet.aliyuncs.com,ChinaMax
+HOST-SUFFIX,osxapps.itunes.g.aaplimg.com,ChinaMax
 HOST-SUFFIX,otcaumiu.com,ChinaMax
 HOST-SUFFIX,otqyzk7mx2t8.com,ChinaMax
 HOST-SUFFIX,ottcn.com,ChinaMax
@@ -11412,6 +11424,7 @@ HOST-SUFFIX,svk3o97xmyid93.com,ChinaMax
 HOST-SUFFIX,svqsokp.com,ChinaMax
 HOST-SUFFIX,swan366.com,ChinaMax
 HOST-SUFFIX,swaqds.com,ChinaMax
+HOST-SUFFIX,swcdn.g.aaplimg.com,ChinaMax
 HOST-SUFFIX,swd7.cn,ChinaMax
 HOST-SUFFIX,sweetystory.com,ChinaMax
 HOST-SUFFIX,swhysc.com,ChinaMax
@@ -25332,6 +25345,7 @@ IP-CIDR,211.90.128.0/18,ChinaMax
 IP-CIDR,211.90.192.0/20,ChinaMax
 IP-CIDR,211.90.216.0/21,ChinaMax
 IP-CIDR,211.90.224.0/19,ChinaMax
+IP-CIDR,211.91.0.0/17,ChinaMax
 IP-CIDR,211.91.0.0/18,ChinaMax
 IP-CIDR,211.91.120.0/21,ChinaMax
 IP-CIDR,211.91.128.0/18,ChinaMax

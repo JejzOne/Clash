@@ -1,9 +1,9 @@
 # NAME: China(国内网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 02:42:29
+# UPDATED: 2026-12-28 04:31:33
 # HOST: 20
-# HOST-SUFFIX: 6487
+# HOST-SUFFIX: 6495
 # HOST-WILDCARD: 2
 # HOST-KEYWORD: 10
 # USER-AGENT: 30
@@ -72,8 +72,10 @@ HOST-SUFFIX,123294.com,China
 HOST-SUFFIX,123624.com,China
 HOST-SUFFIX,123641.com,China
 HOST-SUFFIX,12365auto.com,China
+HOST-SUFFIX,123684.com,China
 HOST-SUFFIX,123842.com,China
 HOST-SUFFIX,123860.com,China
+HOST-SUFFIX,123865.com,China
 HOST-SUFFIX,123912.com,China
 HOST-SUFFIX,123952.com,China
 HOST-SUFFIX,123957.com,China
@@ -679,6 +681,7 @@ HOST-SUFFIX,appchina.com,China
 HOST-SUFFIX,appeeres.com,China
 HOST-SUFFIX,appinn.com,China
 HOST-SUFFIX,appjiagu.com,China
+HOST-SUFFIX,appldnld.g.aaplimg.com,China
 HOST-SUFFIX,applogcdn.com,China
 HOST-SUFFIX,applysquare.com,China
 HOST-SUFFIX,applysquare.net,China
@@ -1233,6 +1236,7 @@ HOST-SUFFIX,cdntips.com,China
 HOST-SUFFIX,cdntips.net,China
 HOST-SUFFIX,cdrcb.com,China
 HOST-SUFFIX,cdrcbank.com,China
+HOST-SUFFIX,cds-cdn.v.aaplimg.com,China
 HOST-SUFFIX,cdut.top,China
 HOST-SUFFIX,ceair.com,China
 HOST-SUFFIX,cebbank.com,China
@@ -1935,6 +1939,7 @@ HOST-SUFFIX,douyu.tv,China
 HOST-SUFFIX,douyuscdn.com,China
 HOST-SUFFIX,douyutv.com,China
 HOST-SUFFIX,downcc.com,China
+HOST-SUFFIX,download.windowsupdate.com,China
 HOST-SUFFIX,downxia.com,China
 HOST-SUFFIX,downyi.com,China
 HOST-SUFFIX,dpfile.com,China
@@ -2985,6 +2990,7 @@ HOST-SUFFIX,instreet.com,China
 HOST-SUFFIX,intsig.com,China
 HOST-SUFFIX,intsig.net,China
 HOST-SUFFIX,ioppo.net,China
+HOST-SUFFIX,iosapps.itunes.g.aaplimg.com,China
 HOST-SUFFIX,iot-tencent.com,China
 HOST-SUFFIX,iotronic.tech,China
 HOST-SUFFIX,ip138.com,China
@@ -4259,6 +4265,7 @@ HOST-SUFFIX,originalvod.com,China
 HOST-SUFFIX,osbdf.com,China
 HOST-SUFFIX,oschina.net,China
 HOST-SUFFIX,oshwhub.com,China
+HOST-SUFFIX,osxapps.itunes.g.aaplimg.com,China
 HOST-SUFFIX,ottcn.com,China
 HOST-SUFFIX,oupeng.com,China
 HOST-SUFFIX,ourbits.club,China
@@ -4962,6 +4969,7 @@ HOST-SUFFIX,sursung.com,China
 HOST-SUFFIX,suu-fun.com,China
 HOST-SUFFIX,suufun.com,China
 HOST-SUFFIX,suzuki-china.com,China
+HOST-SUFFIX,swcdn.g.aaplimg.com,China
 HOST-SUFFIX,swhysc.com,China
 HOST-SUFFIX,swsmu.com,China
 HOST-SUFFIX,sxcxldjy.com,China

@@ -1,9 +1,9 @@
 # NAME: GlobalAI(全球AI)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-27 14:26:43
-# HOST: 297
-# HOST-SUFFIX: 551
+# UPDATED: 2026-12-28 15:38:35
+# HOST: 290
+# HOST-SUFFIX: 552
 # HOST-KEYWORD: 11
 # IP-CIDR: 3
 # IP6-CIDR: 2
@@ -17,12 +17,9 @@ HOST,ai.zhaomi.cn,GlobalAI
 HOST,aicloud-fe.ydstatic.com,GlobalAI
 HOST,aicode.clients.google.com,GlobalAI
 HOST,aicode.clients6.google.com,GlobalAI
-HOST,aicode.googleapis.com,GlobalAI
-HOST,aida.googleapis.com,GlobalAI
 HOST,aigc.s3.amazonaws.com,GlobalAI
 HOST,aip.baidubce.com,GlobalAI
 HOST,aisandbox-pa-webchannel.clients6.google.com,GlobalAI
-HOST,aisandbox-pa.googleapis.com,GlobalAI
 HOST,alkalicore-pa.clients.google.com,GlobalAI
 HOST,alkalicore-pa.clients6.google.com,GlobalAI
 HOST,alkalimakersuite-pa.clients.google.com,GlobalAI
@@ -128,9 +125,7 @@ HOST,frontier-sg.capcut.com,GlobalAI
 HOST,frontier.jianying.com,GlobalAI
 HOST,gateway.bingviz.microsoft.net,GlobalAI
 HOST,gateway.bingviz.microsoftapp.net,GlobalAI
-HOST,geller-pa.googleapis.com,GlobalAI
 HOST,geminiweb-pa.clients.google.com,GlobalAI
-HOST,generativelanguage.googleapis.com,GlobalAI
 HOST,http-intake.logs.us5.datadoghq.com,GlobalAI
 HOST,hunyuan.tencentcloudapi.com,GlobalAI
 HOST,idetoolkits-hostedfiles.amazonaws.com,GlobalAI
@@ -141,7 +136,6 @@ HOST,images.workoscdn.com,GlobalAI
 HOST,img-1336283408.cos.accelerate.myqcloud.com,GlobalAI
 HOST,integrate.api.nvidia.com,GlobalAI
 HOST,kieai.redpandaai.co,GlobalAI
-HOST,labstailwind.pa.googleapis.com,GlobalAI
 HOST,lf3-lv-buz.vlabstatic.com,GlobalAI
 HOST,liblibai-online.liblib.cloud,GlobalAI
 HOST,liblibai-web-static.liblib.cloud,GlobalAI
@@ -191,7 +185,6 @@ HOST,peiyin.xunfei.cn,GlobalAI
 HOST,peiyinshenqi-1254161078.file.myqcloud.com,GlobalAI
 HOST,ppl-ai-file-upload.s3.amazonaws.com,GlobalAI
 HOST,pplx-res.cloudinary.com,GlobalAI
-HOST,proactivebackend-pa.googleapis.com,GlobalAI
 HOST,production-copilot-host-austriaeast.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-centralus-02.webpubsub.azure.com,GlobalAI
 HOST,production-copilot-host-centralus.webpubsub.azure.com,GlobalAI
@@ -207,7 +200,6 @@ HOST,qcdn.zhaomi.cn,GlobalAI
 HOST,qianfan.baidubce.com,GlobalAI
 HOST,qncdn-file.zhaomi.cn,GlobalAI
 HOST,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,GlobalAI
-HOST,robinfrontend-pa.googleapis.com,GlobalAI
 HOST,rum.browser-intake-datadoghq.com,GlobalAI
 HOST,runway-static-assets.s3.amazonaws.com,GlobalAI
 HOST,seko-resource.sensetime.com,GlobalAI
@@ -231,6 +223,7 @@ HOST,static-oiioii-sg.hogiai.cn,GlobalAI
 HOST,static-openstorage.xfyousheng.com,GlobalAI
 HOST,static.aiquickdraw.com,GlobalAI
 HOST,static.cloudflareinsights.com,GlobalAI
+HOST,stitch.googleapis.com,GlobalAI
 HOST,storage.googleapis.com,GlobalAI
 HOST,sydney.bing.com,GlobalAI
 HOST,tc-nj-backend-ms-pub-cdn.mobvoi.com,GlobalAI
@@ -775,6 +768,7 @@ HOST-SUFFIX,starling.zijieapi.com,GlobalAI
 HOST-SUFFIX,statsigapi.net,GlobalAI
 HOST-SUFFIX,stepfun.ai,GlobalAI
 HOST-SUFFIX,stepfun.com,GlobalAI
+HOST-SUFFIX,stitch.google.com,GlobalAI
 HOST-SUFFIX,stitch.withgoogle.com,GlobalAI
 HOST-SUFFIX,stripe.com,GlobalAI
 HOST-SUFFIX,suno.ai,GlobalAI

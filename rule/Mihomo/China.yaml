@@ -1,10 +1,10 @@
 # NAME: China(国内网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 02:42:37
+# UPDATED: 2026-12-28 04:31:42
 # BEHAVIOR: classical
 # DOMAIN: 20
-# DOMAIN-SUFFIX: 6487
+# DOMAIN-SUFFIX: 6495
 # DOMAIN-KEYWORD: 10
 # DOMAIN-WILDCARD: 2
 # IP-CIDR: 3824
@@ -73,8 +73,10 @@ payload:
 - 'DOMAIN-SUFFIX,123624.com'
 - 'DOMAIN-SUFFIX,123641.com'
 - 'DOMAIN-SUFFIX,12365auto.com'
+- 'DOMAIN-SUFFIX,123684.com'
 - 'DOMAIN-SUFFIX,123842.com'
 - 'DOMAIN-SUFFIX,123860.com'
+- 'DOMAIN-SUFFIX,123865.com'
 - 'DOMAIN-SUFFIX,123912.com'
 - 'DOMAIN-SUFFIX,123952.com'
 - 'DOMAIN-SUFFIX,123957.com'
@@ -680,6 +682,7 @@ payload:
 - 'DOMAIN-SUFFIX,appeeres.com'
 - 'DOMAIN-SUFFIX,appinn.com'
 - 'DOMAIN-SUFFIX,appjiagu.com'
+- 'DOMAIN-SUFFIX,appldnld.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,applogcdn.com'
 - 'DOMAIN-SUFFIX,applysquare.com'
 - 'DOMAIN-SUFFIX,applysquare.net'
@@ -1234,6 +1237,7 @@ payload:
 - 'DOMAIN-SUFFIX,cdntips.net'
 - 'DOMAIN-SUFFIX,cdrcb.com'
 - 'DOMAIN-SUFFIX,cdrcbank.com'
+- 'DOMAIN-SUFFIX,cds-cdn.v.aaplimg.com'
 - 'DOMAIN-SUFFIX,cdut.top'
 - 'DOMAIN-SUFFIX,ceair.com'
 - 'DOMAIN-SUFFIX,cebbank.com'
@@ -1936,6 +1940,7 @@ payload:
 - 'DOMAIN-SUFFIX,douyuscdn.com'
 - 'DOMAIN-SUFFIX,douyutv.com'
 - 'DOMAIN-SUFFIX,downcc.com'
+- 'DOMAIN-SUFFIX,download.windowsupdate.com'
 - 'DOMAIN-SUFFIX,downxia.com'
 - 'DOMAIN-SUFFIX,downyi.com'
 - 'DOMAIN-SUFFIX,dpfile.com'
@@ -2986,6 +2991,7 @@ payload:
 - 'DOMAIN-SUFFIX,intsig.com'
 - 'DOMAIN-SUFFIX,intsig.net'
 - 'DOMAIN-SUFFIX,ioppo.net'
+- 'DOMAIN-SUFFIX,iosapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,iot-tencent.com'
 - 'DOMAIN-SUFFIX,iotronic.tech'
 - 'DOMAIN-SUFFIX,ip138.com'
@@ -4260,6 +4266,7 @@ payload:
 - 'DOMAIN-SUFFIX,osbdf.com'
 - 'DOMAIN-SUFFIX,oschina.net'
 - 'DOMAIN-SUFFIX,oshwhub.com'
+- 'DOMAIN-SUFFIX,osxapps.itunes.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,ottcn.com'
 - 'DOMAIN-SUFFIX,oupeng.com'
 - 'DOMAIN-SUFFIX,ourbits.club'
@@ -4963,6 +4970,7 @@ payload:
 - 'DOMAIN-SUFFIX,suu-fun.com'
 - 'DOMAIN-SUFFIX,suufun.com'
 - 'DOMAIN-SUFFIX,suzuki-china.com'
+- 'DOMAIN-SUFFIX,swcdn.g.aaplimg.com'
 - 'DOMAIN-SUFFIX,swhysc.com'
 - 'DOMAIN-SUFFIX,swsmu.com'
 - 'DOMAIN-SUFFIX,sxcxldjy.com'

@@ -1,10 +1,10 @@
 # NAME: GlobalAI(全球AI)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-27 14:26:47
+# UPDATED: 2026-12-28 15:38:41
 # BEHAVIOR: classical
-# DOMAIN: 297
-# DOMAIN-SUFFIX: 551
+# DOMAIN: 290
+# DOMAIN-SUFFIX: 552
 # DOMAIN-KEYWORD: 11
 # IP-CIDR: 3
 # IP-CIDR6: 2
@@ -20,12 +20,9 @@ payload:
 - 'DOMAIN,aicloud-fe.ydstatic.com'
 - 'DOMAIN,aicode.clients.google.com'
 - 'DOMAIN,aicode.clients6.google.com'
-- 'DOMAIN,aicode.googleapis.com'
-- 'DOMAIN,aida.googleapis.com'
 - 'DOMAIN,aigc.s3.amazonaws.com'
 - 'DOMAIN,aip.baidubce.com'
 - 'DOMAIN,aisandbox-pa-webchannel.clients6.google.com'
-- 'DOMAIN,aisandbox-pa.googleapis.com'
 - 'DOMAIN,alkalicore-pa.clients.google.com'
 - 'DOMAIN,alkalicore-pa.clients6.google.com'
 - 'DOMAIN,alkalimakersuite-pa.clients.google.com'
@@ -131,9 +128,7 @@ payload:
 - 'DOMAIN,frontier.jianying.com'
 - 'DOMAIN,gateway.bingviz.microsoft.net'
 - 'DOMAIN,gateway.bingviz.microsoftapp.net'
-- 'DOMAIN,geller-pa.googleapis.com'
 - 'DOMAIN,geminiweb-pa.clients.google.com'
-- 'DOMAIN,generativelanguage.googleapis.com'
 - 'DOMAIN,http-intake.logs.us5.datadoghq.com'
 - 'DOMAIN,hunyuan.tencentcloudapi.com'
 - 'DOMAIN,idetoolkits-hostedfiles.amazonaws.com'
@@ -144,7 +139,6 @@ payload:
 - 'DOMAIN,img-1336283408.cos.accelerate.myqcloud.com'
 - 'DOMAIN,integrate.api.nvidia.com'
 - 'DOMAIN,kieai.redpandaai.co'
-- 'DOMAIN,labstailwind.pa.googleapis.com'
 - 'DOMAIN,lf3-lv-buz.vlabstatic.com'
 - 'DOMAIN,liblibai-online.liblib.cloud'
 - 'DOMAIN,liblibai-web-static.liblib.cloud'
@@ -194,7 +188,6 @@ payload:
 - 'DOMAIN,peiyinshenqi-1254161078.file.myqcloud.com'
 - 'DOMAIN,ppl-ai-file-upload.s3.amazonaws.com'
 - 'DOMAIN,pplx-res.cloudinary.com'
-- 'DOMAIN,proactivebackend-pa.googleapis.com'
 - 'DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com'
 - 'DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com'
 - 'DOMAIN,production-copilot-host-centralus.webpubsub.azure.com'
@@ -210,7 +203,6 @@ payload:
 - 'DOMAIN,qianfan.baidubce.com'
 - 'DOMAIN,qncdn-file.zhaomi.cn'
 - 'DOMAIN,qodercn-jb.oss-cn-hangzhou.aliyuncs.com'
-- 'DOMAIN,robinfrontend-pa.googleapis.com'
 - 'DOMAIN,rum.browser-intake-datadoghq.com'
 - 'DOMAIN,runway-static-assets.s3.amazonaws.com'
 - 'DOMAIN,seko-resource.sensetime.com'
@@ -234,6 +226,7 @@ payload:
 - 'DOMAIN,static-openstorage.xfyousheng.com'
 - 'DOMAIN,static.aiquickdraw.com'
 - 'DOMAIN,static.cloudflareinsights.com'
+- 'DOMAIN,stitch.googleapis.com'
 - 'DOMAIN,storage.googleapis.com'
 - 'DOMAIN,sydney.bing.com'
 - 'DOMAIN,tc-nj-backend-ms-pub-cdn.mobvoi.com'
@@ -778,6 +771,7 @@ payload:
 - 'DOMAIN-SUFFIX,statsigapi.net'
 - 'DOMAIN-SUFFIX,stepfun.ai'
 - 'DOMAIN-SUFFIX,stepfun.com'
+- 'DOMAIN-SUFFIX,stitch.google.com'
 - 'DOMAIN-SUFFIX,stitch.withgoogle.com'
 - 'DOMAIN-SUFFIX,stripe.com'
 - 'DOMAIN-SUFFIX,suno.ai'
