@@ -1,8 +1,8 @@
 # NAME: Apple(苹果服务)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-19 16:29:30
-# HOST: 281
+# UPDATED: 2026-12-30 16:01:46
+# HOST: 282
 # HOST-SUFFIX: 1644
 # HOST-WILDCARD: 15
 # HOST-KEYWORD: 5
@@ -99,6 +99,7 @@ HOST,cvws.icloud-content.com,Apple
 HOST,dd-cdn.origin-apple.com.akadns.net,Apple
 HOST,dejavu.apple.com,Apple
 HOST,developer.apple.com,Apple
+HOST,device-config.pcms.apple.com,Apple
 HOST,devimages-cdn.apple.com,Apple
 HOST,devstreaming-cdn.apple.com,Apple
 HOST,discussionschinese.apple.com,Apple

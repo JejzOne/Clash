@@ -1,10 +1,10 @@
 # NAME: Game(游戏)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 19:46:14
+# UPDATED: 2026-12-31 14:41:21
 # BEHAVIOR: classical
 # DOMAIN: 127
-# DOMAIN-SUFFIX: 1199
+# DOMAIN-SUFFIX: 1203
 # DOMAIN-KEYWORD: 4
 # IP-CIDR: 12
 
@@ -283,6 +283,7 @@ payload:
 - 'DOMAIN-SUFFIX,blzmedia-a.akamaihd.net'
 - 'DOMAIN-SUFFIX,blznav.akamaized.net'
 - 'DOMAIN-SUFFIX,blzstatic.cn'
+- 'DOMAIN-SUFFIX,blzstatic.com'
 - 'DOMAIN-SUFFIX,bnet.163.com'
 - 'DOMAIN-SUFFIX,bnetcmsus-a.akamaihd.net'
 - 'DOMAIN-SUFFIX,bnetproduct-a.akamaihd.net'
@@ -559,6 +560,7 @@ payload:
 - 'DOMAIN-SUFFIX,hutpromos.com'
 - 'DOMAIN-SUFFIX,hycdn.cn'
 - 'DOMAIN-SUFFIX,hycdn.com'
+- 'DOMAIN-SUFFIX,hyhudong.com'
 - 'DOMAIN-SUFFIX,hypergryph.cn'
 - 'DOMAIN-SUFFIX,hypergryph.com'
 - 'DOMAIN-SUFFIX,hypergryph.com.cn'
@@ -666,6 +668,7 @@ payload:
 - 'DOMAIN-SUFFIX,maimai.wahlap.com'
 - 'DOMAIN-SUFFIX,maindown4399.com'
 - 'DOMAIN-SUFFIX,makearmanotwar.com'
+- 'DOMAIN-SUFFIX,manjuu.com'
 - 'DOMAIN-SUFFIX,marioandluigidreamteam.com'
 - 'DOMAIN-SUFFIX,mariobroswii.com'
 - 'DOMAIN-SUFFIX,mariokart.cn'
@@ -1049,6 +1052,7 @@ payload:
 - 'DOMAIN-SUFFIX,starcraft2.com'
 - 'DOMAIN-SUFFIX,starfox.com'
 - 'DOMAIN-SUFFIX,stargazer-games.com'
+- 'DOMAIN-SUFFIX,starrails.com'
 - 'DOMAIN-SUFFIX,starwarsbattlefront.com'
 - 'DOMAIN-SUFFIX,starwarsbattlefront2.com'
 - 'DOMAIN-SUFFIX,starwarsfallenorder.com'

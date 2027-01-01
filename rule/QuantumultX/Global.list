@@ -1,9 +1,9 @@
 # NAME: Global(全球网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 23:04:47
-# HOST: 1862
-# HOST-SUFFIX: 20325
+# UPDATED: 2026-12-31 11:41:19
+# HOST: 1863
+# HOST-SUFFIX: 20339
 # HOST-WILDCARD: 61
 # HOST-KEYWORD: 41
 # USER-AGENT: 2
@@ -1819,6 +1819,7 @@ HOST,wa.arounddeal.com,Global
 HOST,wa1.aninoapps.com,Global
 HOST,waitlisted.co,Global
 HOST,wandi-6402.kxcdn.com,Global
+HOST,watch.tableplus.com,Global
 HOST,wcpstatic.microsoft.com,Global
 HOST,wctour-images.worldchess.com,Global
 HOST,web-assets.esetstatic.com,Global
@@ -2582,6 +2583,7 @@ HOST-SUFFIX,adobetechcommdemo.com,Global
 HOST-SUFFIX,adobexdplatform.com,Global
 HOST-SUFFIX,adorevids.com,Global
 HOST-SUFFIX,ads-pixiv.net,Global
+HOST-SUFFIX,ads.yandex,Global
 HOST-SUFFIX,adsadvisor.io,Global
 HOST-SUFFIX,adsense.com,Global
 HOST-SUFFIX,adsensecustomsearchads.com,Global
@@ -4928,6 +4930,7 @@ HOST-SUFFIX,blurams.app,Global
 HOST-SUFFIX,blurams.com,Global
 HOST-SUFFIX,blylq.buzz,Global
 HOST-SUFFIX,blz-contentstack.com,Global
+HOST-SUFFIX,blzstatic.com,Global
 HOST-SUFFIX,bmdru.com,Global
 HOST-SUFFIX,bmia.org,Global
 HOST-SUFFIX,bmj.com,Global
@@ -5397,6 +5400,7 @@ HOST-SUFFIX,bronto.com,Global
 HOST-SUFFIX,brotli.org,Global
 HOST-SUFFIX,brourou.com,Global
 HOST-SUFFIX,browser.events.data.msn.cn,Global
+HOST-SUFFIX,browser.events.data.msn.com,Global
 HOST-SUFFIX,browser.run,Global
 HOST-SUFFIX,brutalbdsmtube.com,Global
 HOST-SUFFIX,brutalfetish.com,Global
@@ -6855,6 +6859,7 @@ HOST-SUFFIX,dat.foundation,Global
 HOST-SUFFIX,data-vocabulary.org,Global
 HOST-SUFFIX,data.com,Global
 HOST-SUFFIX,data.debugbear.com,Global
+HOST-SUFFIX,data.microsoft.com,Global
 HOST-SUFFIX,data18.com,Global
 HOST-SUFFIX,datacloudmy.com,Global
 HOST-SUFFIX,dataframeworks.com,Global
@@ -11566,6 +11571,7 @@ HOST-SUFFIX,institut-tibetain.org,Global
 HOST-SUFFIX,instituteofwar.org,Global
 HOST-SUFFIX,instructables.com,Global
 HOST-SUFFIX,insuyo.xyz,Global
+HOST-SUFFIX,int-azure-api.net,Global
 HOST-SUFFIX,intagram.com,Global
 HOST-SUFFIX,intagrm.com,Global
 HOST-SUFFIX,intc.com,Global
@@ -14640,6 +14646,7 @@ HOST-SUFFIX,namemc.com,Global
 HOST-SUFFIX,namemybeats.com,Global
 HOST-SUFFIX,namu.wiki,Global
 HOST-SUFFIX,nan-net.com,Global
+HOST-SUFFIX,nano.org,Global
 HOST-SUFFIX,nanopool.org,Global
 HOST-SUFFIX,nanyang.com,Global
 HOST-SUFFIX,nanyangpost.com,Global
@@ -15275,6 +15282,7 @@ HOST-SUFFIX,nudefiles.net,Global
 HOST-SUFFIX,nudekenya.com,Global
 HOST-SUFFIX,nudelive.com,Global
 HOST-SUFFIX,nudematurewomenpics.com,Global
+HOST-SUFFIX,nudeov.com,Global
 HOST-SUFFIX,nudes7.com,Global
 HOST-SUFFIX,nudespree.com,Global
 HOST-SUFFIX,nudeteen.org,Global
@@ -16416,6 +16424,7 @@ HOST-SUFFIX,proseries.com,Global
 HOST-SUFFIX,prostores.com,Global
 HOST-SUFFIX,prostudiobeatscybersale.com,Global
 HOST-SUFFIX,prothots.com,Global
+HOST-SUFFIX,protobuf.dev,Global
 HOST-SUFFIX,proton.me,Global
 HOST-SUFFIX,protondb.com,Global
 HOST-SUFFIX,protonmail.com,Global
@@ -17408,6 +17417,7 @@ HOST-SUFFIX,screenwisetrendspanel.com,Global
 HOST-SUFFIX,screw-my-wife.com,Global
 HOST-SUFFIX,scribd.com,Global
 HOST-SUFFIX,scribdassets.com,Global
+HOST-SUFFIX,scriptcat.org,Global
 HOST-SUFFIX,scripts.gatorapi.com,Global
 HOST-SUFFIX,scriptspot.com,Global
 HOST-SUFFIX,scrolller.com,Global
@@ -18412,6 +18422,7 @@ HOST-SUFFIX,starlink.com,Global
 HOST-SUFFIX,starott.com,Global
 HOST-SUFFIX,starp2p.com,Global
 HOST-SUFFIX,starplus.com,Global
+HOST-SUFFIX,starrails.com,Global
 HOST-SUFFIX,starship-ent.com,Global
 HOST-SUFFIX,starsze.icu,Global
 HOST-SUFFIX,start.com,Global
@@ -18467,6 +18478,7 @@ HOST-SUFFIX,steemit.com,Global
 HOST-SUFFIX,steemitimages.com,Global
 HOST-SUFFIX,steezylist.com,Global
 HOST-SUFFIX,steganos.com,Global
+HOST-SUFFIX,stel.com,Global
 HOST-SUFFIX,stellasora.global,Global
 HOST-SUFFIX,stepdaughter.love,Global
 HOST-SUFFIX,stephaniered.com,Global
@@ -18901,6 +18913,7 @@ HOST-SUFFIX,telebay.com,Global
 HOST-SUFFIX,telega.info,Global
 HOST-SUFFIX,telega.me,Global
 HOST-SUFFIX,telekom.com,Global
+HOST-SUFFIX,telemetry.microsoft.com,Global
 HOST-SUFFIX,telemundo.com,Global
 HOST-SUFFIX,telerik.com,Global
 HOST-SUFFIX,telesell.com,Global
@@ -19924,6 +19937,7 @@ HOST-SUFFIX,usvimosquito.com,Global
 HOST-SUFFIX,usvimosquitoproject.com,Global
 HOST-SUFFIX,ut-assets.com,Global
 HOST-SUFFIX,utdstc.com,Global
+HOST-SUFFIX,utopia.cool,Global
 HOST-SUFFIX,utopianpal.com,Global
 HOST-SUFFIX,uug22.com,Global
 HOST-SUFFIX,uug23.com,Global
@@ -19978,6 +19992,7 @@ HOST-SUFFIX,v0.dev,Global
 HOST-SUFFIX,v2.help,Global
 HOST-SUFFIX,v2ex.co,Global
 HOST-SUFFIX,v2ex.com,Global
+HOST-SUFFIX,v2ex.pro,Global
 HOST-SUFFIX,v2fly.org,Global
 HOST-SUFFIX,v2ph.com,Global
 HOST-SUFFIX,v2ray.com,Global

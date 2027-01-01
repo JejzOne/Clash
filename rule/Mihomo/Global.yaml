@@ -1,10 +1,10 @@
 # NAME: Global(全球网站)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-27 23:04:59
+# UPDATED: 2026-12-31 11:41:50
 # BEHAVIOR: classical
-# DOMAIN: 1862
-# DOMAIN-SUFFIX: 20325
+# DOMAIN: 1863
+# DOMAIN-SUFFIX: 20339
 # DOMAIN-KEYWORD: 41
 # DOMAIN-WILDCARD: 61
 # PROCESS-NAME: 8
@@ -1821,6 +1821,7 @@ payload:
 - 'DOMAIN,wa1.aninoapps.com'
 - 'DOMAIN,waitlisted.co'
 - 'DOMAIN,wandi-6402.kxcdn.com'
+- 'DOMAIN,watch.tableplus.com'
 - 'DOMAIN,wcpstatic.microsoft.com'
 - 'DOMAIN,wctour-images.worldchess.com'
 - 'DOMAIN,web-assets.esetstatic.com'
@@ -2584,6 +2585,7 @@ payload:
 - 'DOMAIN-SUFFIX,adobexdplatform.com'
 - 'DOMAIN-SUFFIX,adorevids.com'
 - 'DOMAIN-SUFFIX,ads-pixiv.net'
+- 'DOMAIN-SUFFIX,ads.yandex'
 - 'DOMAIN-SUFFIX,adsadvisor.io'
 - 'DOMAIN-SUFFIX,adsense.com'
 - 'DOMAIN-SUFFIX,adsensecustomsearchads.com'
@@ -4930,6 +4932,7 @@ payload:
 - 'DOMAIN-SUFFIX,blurams.com'
 - 'DOMAIN-SUFFIX,blylq.buzz'
 - 'DOMAIN-SUFFIX,blz-contentstack.com'
+- 'DOMAIN-SUFFIX,blzstatic.com'
 - 'DOMAIN-SUFFIX,bmdru.com'
 - 'DOMAIN-SUFFIX,bmia.org'
 - 'DOMAIN-SUFFIX,bmj.com'
@@ -5399,6 +5402,7 @@ payload:
 - 'DOMAIN-SUFFIX,brotli.org'
 - 'DOMAIN-SUFFIX,brourou.com'
 - 'DOMAIN-SUFFIX,browser.events.data.msn.cn'
+- 'DOMAIN-SUFFIX,browser.events.data.msn.com'
 - 'DOMAIN-SUFFIX,browser.run'
 - 'DOMAIN-SUFFIX,brutalbdsmtube.com'
 - 'DOMAIN-SUFFIX,brutalfetish.com'
@@ -6857,6 +6861,7 @@ payload:
 - 'DOMAIN-SUFFIX,data-vocabulary.org'
 - 'DOMAIN-SUFFIX,data.com'
 - 'DOMAIN-SUFFIX,data.debugbear.com'
+- 'DOMAIN-SUFFIX,data.microsoft.com'
 - 'DOMAIN-SUFFIX,data18.com'
 - 'DOMAIN-SUFFIX,datacloudmy.com'
 - 'DOMAIN-SUFFIX,dataframeworks.com'
@@ -11568,6 +11573,7 @@ payload:
 - 'DOMAIN-SUFFIX,instituteofwar.org'
 - 'DOMAIN-SUFFIX,instructables.com'
 - 'DOMAIN-SUFFIX,insuyo.xyz'
+- 'DOMAIN-SUFFIX,int-azure-api.net'
 - 'DOMAIN-SUFFIX,intagram.com'
 - 'DOMAIN-SUFFIX,intagrm.com'
 - 'DOMAIN-SUFFIX,intc.com'
@@ -14642,6 +14648,7 @@ payload:
 - 'DOMAIN-SUFFIX,namemybeats.com'
 - 'DOMAIN-SUFFIX,namu.wiki'
 - 'DOMAIN-SUFFIX,nan-net.com'
+- 'DOMAIN-SUFFIX,nano.org'
 - 'DOMAIN-SUFFIX,nanopool.org'
 - 'DOMAIN-SUFFIX,nanyang.com'
 - 'DOMAIN-SUFFIX,nanyangpost.com'
@@ -15277,6 +15284,7 @@ payload:
 - 'DOMAIN-SUFFIX,nudekenya.com'
 - 'DOMAIN-SUFFIX,nudelive.com'
 - 'DOMAIN-SUFFIX,nudematurewomenpics.com'
+- 'DOMAIN-SUFFIX,nudeov.com'
 - 'DOMAIN-SUFFIX,nudes7.com'
 - 'DOMAIN-SUFFIX,nudespree.com'
 - 'DOMAIN-SUFFIX,nudeteen.org'
@@ -16418,6 +16426,7 @@ payload:
 - 'DOMAIN-SUFFIX,prostores.com'
 - 'DOMAIN-SUFFIX,prostudiobeatscybersale.com'
 - 'DOMAIN-SUFFIX,prothots.com'
+- 'DOMAIN-SUFFIX,protobuf.dev'
 - 'DOMAIN-SUFFIX,proton.me'
 - 'DOMAIN-SUFFIX,protondb.com'
 - 'DOMAIN-SUFFIX,protonmail.com'
@@ -17410,6 +17419,7 @@ payload:
 - 'DOMAIN-SUFFIX,screw-my-wife.com'
 - 'DOMAIN-SUFFIX,scribd.com'
 - 'DOMAIN-SUFFIX,scribdassets.com'
+- 'DOMAIN-SUFFIX,scriptcat.org'
 - 'DOMAIN-SUFFIX,scripts.gatorapi.com'
 - 'DOMAIN-SUFFIX,scriptspot.com'
 - 'DOMAIN-SUFFIX,scrolller.com'
@@ -18414,6 +18424,7 @@ payload:
 - 'DOMAIN-SUFFIX,starott.com'
 - 'DOMAIN-SUFFIX,starp2p.com'
 - 'DOMAIN-SUFFIX,starplus.com'
+- 'DOMAIN-SUFFIX,starrails.com'
 - 'DOMAIN-SUFFIX,starship-ent.com'
 - 'DOMAIN-SUFFIX,starsze.icu'
 - 'DOMAIN-SUFFIX,start.com'
@@ -18469,6 +18480,7 @@ payload:
 - 'DOMAIN-SUFFIX,steemitimages.com'
 - 'DOMAIN-SUFFIX,steezylist.com'
 - 'DOMAIN-SUFFIX,steganos.com'
+- 'DOMAIN-SUFFIX,stel.com'
 - 'DOMAIN-SUFFIX,stellasora.global'
 - 'DOMAIN-SUFFIX,stepdaughter.love'
 - 'DOMAIN-SUFFIX,stephaniered.com'
@@ -18903,6 +18915,7 @@ payload:
 - 'DOMAIN-SUFFIX,telega.info'
 - 'DOMAIN-SUFFIX,telega.me'
 - 'DOMAIN-SUFFIX,telekom.com'
+- 'DOMAIN-SUFFIX,telemetry.microsoft.com'
 - 'DOMAIN-SUFFIX,telemundo.com'
 - 'DOMAIN-SUFFIX,telerik.com'
 - 'DOMAIN-SUFFIX,telesell.com'
@@ -19926,6 +19939,7 @@ payload:
 - 'DOMAIN-SUFFIX,usvimosquitoproject.com'
 - 'DOMAIN-SUFFIX,ut-assets.com'
 - 'DOMAIN-SUFFIX,utdstc.com'
+- 'DOMAIN-SUFFIX,utopia.cool'
 - 'DOMAIN-SUFFIX,utopianpal.com'
 - 'DOMAIN-SUFFIX,uug22.com'
 - 'DOMAIN-SUFFIX,uug23.com'
@@ -19980,6 +19994,7 @@ payload:
 - 'DOMAIN-SUFFIX,v2.help'
 - 'DOMAIN-SUFFIX,v2ex.co'
 - 'DOMAIN-SUFFIX,v2ex.com'
+- 'DOMAIN-SUFFIX,v2ex.pro'
 - 'DOMAIN-SUFFIX,v2fly.org'
 - 'DOMAIN-SUFFIX,v2ph.com'
 - 'DOMAIN-SUFFIX,v2ray.com'

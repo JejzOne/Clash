@@ -1,9 +1,9 @@
 # NAME: Game(游戏)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-23 19:46:12
+# UPDATED: 2026-12-31 14:41:19
 # HOST: 127
-# HOST-SUFFIX: 1199
+# HOST-SUFFIX: 1203
 # HOST-KEYWORD: 4
 # IP-CIDR: 12
 
@@ -281,6 +281,7 @@ HOST-SUFFIX,blzddistkr1-a.akamaihd.net,Game
 HOST-SUFFIX,blzmedia-a.akamaihd.net,Game
 HOST-SUFFIX,blznav.akamaized.net,Game
 HOST-SUFFIX,blzstatic.cn,Game
+HOST-SUFFIX,blzstatic.com,Game
 HOST-SUFFIX,bnet.163.com,Game
 HOST-SUFFIX,bnetcmsus-a.akamaihd.net,Game
 HOST-SUFFIX,bnetproduct-a.akamaihd.net,Game
@@ -557,6 +558,7 @@ HOST-SUFFIX,humblebundle.com,Game
 HOST-SUFFIX,hutpromos.com,Game
 HOST-SUFFIX,hycdn.cn,Game
 HOST-SUFFIX,hycdn.com,Game
+HOST-SUFFIX,hyhudong.com,Game
 HOST-SUFFIX,hypergryph.cn,Game
 HOST-SUFFIX,hypergryph.com,Game
 HOST-SUFFIX,hypergryph.com.cn,Game
@@ -664,6 +666,7 @@ HOST-SUFFIX,mail4399.com,Game
 HOST-SUFFIX,maimai.wahlap.com,Game
 HOST-SUFFIX,maindown4399.com,Game
 HOST-SUFFIX,makearmanotwar.com,Game
+HOST-SUFFIX,manjuu.com,Game
 HOST-SUFFIX,marioandluigidreamteam.com,Game
 HOST-SUFFIX,mariobroswii.com,Game
 HOST-SUFFIX,mariokart.cn,Game
@@ -1047,6 +1050,7 @@ HOST-SUFFIX,starcraft.com,Game
 HOST-SUFFIX,starcraft2.com,Game
 HOST-SUFFIX,starfox.com,Game
 HOST-SUFFIX,stargazer-games.com,Game
+HOST-SUFFIX,starrails.com,Game
 HOST-SUFFIX,starwarsbattlefront.com,Game
 HOST-SUFFIX,starwarsbattlefront2.com,Game
 HOST-SUFFIX,starwarsfallenorder.com,Game

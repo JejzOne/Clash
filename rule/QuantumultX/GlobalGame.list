@@ -1,9 +1,9 @@
 # NAME: GlobalGame(全球游戏)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev/
-# UPDATED: 2026-12-24 04:48:21
+# UPDATED: 2026-12-31 18:21:05
 # HOST: 98
-# HOST-SUFFIX: 808
+# HOST-SUFFIX: 810
 
 HOST,a.ppy.sh,GlobalGame
 HOST,a4e8s8k3.map2.ssl.hwcdn.net,GlobalGame
@@ -165,6 +165,7 @@ HOST-SUFFIX,bluearchive-cn.com,GlobalGame
 HOST-SUFFIX,bluearchive.jp,GlobalGame
 HOST-SUFFIX,bluearchive.nexon.com,GlobalGame
 HOST-SUFFIX,blz-contentstack.com,GlobalGame
+HOST-SUFFIX,blzstatic.com,GlobalGame
 HOST-SUFFIX,bohemia.net,GlobalGame
 HOST-SUFFIX,boombeach.com,GlobalGame
 HOST-SUFFIX,bowsersinsidestory.com,GlobalGame
@@ -735,6 +736,7 @@ HOST-SUFFIX,starcraft.com,GlobalGame
 HOST-SUFFIX,starcraft2.com,GlobalGame
 HOST-SUFFIX,starfox.com,GlobalGame
 HOST-SUFFIX,stargazer-games.com,GlobalGame
+HOST-SUFFIX,starrails.com,GlobalGame
 HOST-SUFFIX,starwarsbattlefront.com,GlobalGame
 HOST-SUFFIX,starwarsbattlefront2.com,GlobalGame
 HOST-SUFFIX,starwarsfallenorder.com,GlobalGame

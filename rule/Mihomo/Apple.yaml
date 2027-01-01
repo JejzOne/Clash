@@ -1,9 +1,9 @@
 # NAME: Apple(苹果服务)
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-12-19 16:29:35
+# UPDATED: 2026-12-30 16:01:49
 # BEHAVIOR: classical
-# DOMAIN: 281
+# DOMAIN: 282
 # DOMAIN-SUFFIX: 1644
 # DOMAIN-KEYWORD: 5
 # DOMAIN-WILDCARD: 15
@@ -101,6 +101,7 @@ payload:
 - 'DOMAIN,dd-cdn.origin-apple.com.akadns.net'
 - 'DOMAIN,dejavu.apple.com'
 - 'DOMAIN,developer.apple.com'
+- 'DOMAIN,device-config.pcms.apple.com'
 - 'DOMAIN,devimages-cdn.apple.com'
 - 'DOMAIN,devstreaming-cdn.apple.com'
 - 'DOMAIN,discussionschinese.apple.com'

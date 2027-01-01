@@ -1,11 +1,14 @@
 # NAME: Twitter
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:21:21
+# UPDATED: 2026-12-31 01:27:46
+# HOST: 2
 # HOST-SUFFIX: 27
 # HOST-KEYWORD: 1
 # IP-CIDR: 8
 
+HOST,ads-api.twitter.com,Twitter
+HOST,o30969.ingest.us.sentry.io,Twitter
 HOST-SUFFIX,ads-twitter.com,Twitter
 HOST-SUFFIX,cms-twdigitalassets.com,Twitter
 HOST-SUFFIX,grok.com,Twitter

@@ -1,13 +1,16 @@
 # NAME: Twitter
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:21:21
+# UPDATED: 2026-12-31 01:27:48
 # BEHAVIOR: classical
+# DOMAIN: 2
 # DOMAIN-SUFFIX: 27
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 8
 
 payload:
+- 'DOMAIN,ads-api.twitter.com'
+- 'DOMAIN,o30969.ingest.us.sentry.io'
 - 'DOMAIN-SUFFIX,ads-twitter.com'
 - 'DOMAIN-SUFFIX,cms-twdigitalassets.com'
 - 'DOMAIN-SUFFIX,grok.com'

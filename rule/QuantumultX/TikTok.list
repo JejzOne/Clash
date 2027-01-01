@@ -1,9 +1,9 @@
 # NAME: TikTok
 # AUTHOR: MagicRule
 # REPO: https://magicrule.pages.dev
-# UPDATED: 2026-11-28 18:27:31
+# UPDATED: 2026-12-30 14:13:47
 # HOST: 9
-# HOST-SUFFIX: 52
+# HOST-SUFFIX: 56
 # HOST-KEYWORD: 4
 # USER-AGENT: 1
 
@@ -16,6 +16,10 @@ HOST,roovza.inapps.appsflyersdk.com,TikTok
 HOST,roovza.launches.appsflyersdk.com,TikTok
 HOST,roovza.skadsdk.appsflyersdk.com,TikTok
 HOST,trae-api-sg.mchost.guru,TikTok
+HOST-SUFFIX,ads-api.tiktok.com,TikTok
+HOST-SUFFIX,ads-sg.tiktok.com,TikTok
+HOST-SUFFIX,ads.tiktok.com,TikTok
+HOST-SUFFIX,analytics-sg.tiktok.com,TikTok
 HOST-SUFFIX,analytics.tiktok.com,TikTok
 HOST-SUFFIX,bytedapm.com,TikTok
 HOST-SUFFIX,bytegecko-i18n.com,TikTok
